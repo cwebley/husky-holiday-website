@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 
 const url = process.env.PAGE_URL || 'http://127.0.0.1:8083/';
 const shots = process.env.SCREENSHOT_DIR || '/tmp';
-const surveyURL = 'https://app.rallly.co/poll/H9KAVvkKt5yb';
+const discordURL = 'https://discord.gg/SuCNdEVJbf';
 const viewports = [[320, 568], [390, 844], [430, 932], [700, 900], [1440, 900], [1920, 900]];
 const profile = mkdtempSync(join(tmpdir(), 'husky-page-'));
 const chrome = spawn(process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', [
@@ -226,10 +226,21 @@ try {
       }
     }
   };
-  const checkSurvey = async () => {
-    const links = await evaluate(`[...document.querySelectorAll('a')].filter(a => /survey|vote.*date/i.test(a.textContent) || a.href.includes('rallly.co')).map(a => ({text:a.textContent.trim(),href:a.href}))`);
-    assert(links.length >= 2, 'Expected survey links in the hero and footer');
-    links.forEach(link => assert.equal(link.href, surveyURL, `Survey destination changed: ${link.text}`));
+  const checkEventDate = async () => {
+    const date = await evaluate(`(()=>{const d=document.querySelector('#date');return {
+      title:d.querySelector('h2').textContent.trim(),day:d.querySelector('.calendar__day').textContent,
+      times:[...d.querySelectorAll('time')].map(t=>({text:t.textContent,datetime:t.dateTime})),
+      join:d.querySelector('a').href,footer:document.querySelector('.site-footer__actions a').textContent,
+      pollLinks:document.querySelectorAll('a[href*="rallly.co"]').length,
+      descriptions:[...document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]')].map(m=>m.content)
+    }})()`);
+    assert.equal(date.title, 'Saturday, December 5');
+    assert.equal(date.day, '5');
+    assert.deepEqual(date.times, [{text:'Saturday, December 5',datetime:'2026-12-05'},{text:'8 PM Eastern',datetime:'2026-12-05T20:00:00-05:00'}]);
+    assert.equal(date.join, discordURL);
+    assert.equal(date.footer, 'Dec 5 · 8 PM Eastern');
+    assert.equal(date.pollLinks, 0, 'Date voting is closed');
+    assert(date.descriptions.every(d=>d.includes('Saturday, December 5, 2026 at 8 PM Eastern.')));
   };
   const checkFAQ = async () => {
     const count = await evaluate('document.querySelectorAll("#faq details > summary").length');
@@ -349,10 +360,10 @@ try {
     })()`);
     const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
     assert(!overlaps(ribbon.badge,ribbon.lastLine), `${width}: ribbon covers Raid`);
-    assert(!overlaps(ribbon.badge,ribbon.date), `${width}: ribbon overlaps survey card`);
+    assert(!overlaps(ribbon.badge,ribbon.date), `${width}: ribbon overlaps date card`);
     assert(!overlaps(ribbon.badge,ribbon.subtitle), `${width}: ribbon overlaps subtitle`);
     assert(ribbon.badge.left >= 0 && ribbon.badge.right <= ribbon.width, `${width}: ribbon is clipped`);
-    await checkSurvey();
+    await checkEventDate();
     fluid.push(await evaluate(`(() => {
       const h=document.querySelector('#tournament-title'), p=document.querySelector('#how'), s=getComputedStyle(p), r=p.getBoundingClientRect();
       return {width:innerWidth,body:parseFloat(getComputedStyle(document.body).fontSize),title:parseFloat(getComputedStyle(h).fontSize),
@@ -401,7 +412,7 @@ try {
     }
     await evaluate(`document.querySelector('.tally__reveal').getAnimations()[0].play()`);
     await footerReveal(width, false, capture);
-    console.log(`PASS ${width}x${height}: layout, overflow, fonts, survey, FAQ, forward/reverse footer`);
+    console.log(`PASS ${width}x${height}: layout, overflow, fonts, confirmed date, FAQ, forward/reverse footer`);
   }
   for (const metric of ['body', 'title', 'padding', 'gutter']) {
     assert(fluid.at(-1)[metric] > fluid[0][metric] + .5, `${metric} does not grow across viewports: ${JSON.stringify(fluid)}`);
