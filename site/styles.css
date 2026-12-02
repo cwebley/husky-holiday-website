@@ -68,6 +68,21 @@
 /* Keep room captions aligned with the text column, without boxing in the scene. */
 [data-band] { width: min(1200px, 100%); box-sizing: border-box; margin-inline: auto; }
 .map-photo { box-shadow: inset 0 0 0 1px rgba(0,0,0,.2); }
+.map-new-plaque {
+  position: absolute;
+  top: 24px;
+  right: -18px;
+  transform: rotate(12deg);
+  background: #FFF1D8;
+  color: #8E1F1B;
+  border: 1.5px solid #8E1F1B;
+  border-radius: 4px;
+  padding: 1px 7px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.35);
+}
 
 /* Phone typography, without rearranging the room artwork. */
 @media (max-width: 699px) {
