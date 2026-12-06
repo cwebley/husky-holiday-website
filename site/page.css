@@ -1,4 +1,7 @@
 /* Page composition. Cabin artwork and camera rules stay in styles.css. */
+.sponsor-marks { display: flex; flex-wrap: wrap; gap: 1rem; }
+.sponsor-marks > * { display: grid; place-items: center; width: clamp(90px, 29vw, 140px); aspect-ratio: 1; border-radius: 12px; background: #fff; }
+.sponsor-marks img { width: 100%; height: 100%; border-radius: inherit; object-fit: contain; }
 :root {
   --page-gutter: var(--space-s-m);
   --page-panel-padding: var(--space-s-l);
