@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 
 const url = process.env.PAGE_URL || 'http://127.0.0.1:8083/';
 const shots = process.env.SCREENSHOT_DIR || '/tmp';
-const discordURL = 'https://discord.gg/SuCNdEVJbf';
+const resultsURL = new URL('results/', url).href;
 const viewports = [[320, 568], [390, 844], [430, 932], [700, 900], [1440, 900], [1920, 900]];
 const profile = mkdtempSync(join(tmpdir(), 'husky-page-'));
 const chrome = spawn(process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', [
@@ -227,17 +227,39 @@ try {
     }
   };
   const checkEventDate = async () => {
-    const date = await evaluate(`(()=>{const d=document.querySelector('#date');return {
-      title:d.querySelector('h2').textContent.trim(),day:d.querySelector('.calendar__day').textContent,
-      times:[...d.querySelectorAll('time')].map(t=>({text:t.textContent,datetime:t.dateTime})),
-      join:d.querySelector('a').href,footer:document.querySelector('.site-footer__actions a').textContent,
-      pollLinks:document.querySelectorAll('a[href*="rallly.co"]').length,
-      descriptions:[...document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]')].map(m=>m.content)
-    }})()`);
+    await scroll(0);
+    const date = await evaluate(`(() => {
+      const d = document.querySelector('#date');
+      const inspect = a => {
+        const r = a.getBoundingClientRect();
+        const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+        return { text: a.textContent.trim(), href: a.href, accent: a.classList.contains('button--accent'),
+          visible: r.width > 0 && r.height > 0 && r.left >= 0 && r.right <= innerWidth &&
+            r.top >= 0 && r.bottom <= innerHeight && a.contains(hit),
+          bounds: [r.left,r.top,r.right,r.bottom], hit: hit?.className };
+      };
+      return {
+        title:d.querySelector('h2').textContent.trim(),day:d.querySelector('.calendar__day').textContent,
+        times:[...d.querySelectorAll('time')].map(t=>({text:t.textContent,datetime:t.dateTime})),
+        thanks:d.textContent.includes('Thanks for playing!'), hero:inspect(d.querySelector('a')),
+        results:inspect(document.querySelector('.site-nav__results')),
+        navLinks:[...document.querySelectorAll('.site-nav a')].map(a=>[a.textContent.trim(),a.className]),
+        footer:document.querySelector('.site-footer__actions a').textContent,
+        pollLinks:document.querySelectorAll('a[href*="rallly.co"]').length,
+        descriptions:[...document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]')].map(m=>m.content)
+      };
+    })()`);
     assert.equal(date.title, 'Saturday, December 5');
     assert.equal(date.day, '5');
     assert.deepEqual(date.times, [{text:'Saturday, December 5',datetime:'2026-12-05'},{text:'8 PM Eastern',datetime:'2026-12-05T20:00:00-05:00'}]);
-    assert.equal(date.join, discordURL);
+    assert(date.thanks, 'Hero thanks the players');
+    assert.deepEqual(date.navLinks, [['How it works','site-nav__section'], ['Maps & prizes','site-nav__section'], ['FAQ','site-nav__section'], ['2026 Results','site-nav__results']]);
+    for (const [{visible,bounds,hit,...link},text,href,accent] of [
+      [date.hero,'View results',resultsURL,true], [date.results,'2026 Results',resultsURL,false],
+    ]) {
+      assert.deepEqual(link, {text,href,accent});
+      assert(visible, `Link ${text} is not reachable at ${bounds}: hit ${JSON.stringify(hit)}`);
+    }
     assert.equal(date.footer, 'Dec 5 · 8 PM Eastern');
     assert.equal(date.pollLinks, 0, 'Date voting is closed');
     assert(date.descriptions.every(d=>d.includes('Saturday, December 5, 2026 at 8 PM Eastern.')));
@@ -412,7 +434,7 @@ try {
     }
     await evaluate(`document.querySelector('.tally__reveal').getAnimations()[0].play()`);
     await footerReveal(width, false, capture);
-    console.log(`PASS ${width}x${height}: layout, overflow, fonts, confirmed date, FAQ, forward/reverse footer`);
+    console.log(`PASS ${width}x${height}: layout, overflow, fonts, event date and results links, FAQ, forward/reverse footer`);
   }
   for (const metric of ['body', 'title', 'padding', 'gutter']) {
     assert(fluid.at(-1)[metric] > fluid[0][metric] + .5, `${metric} does not grow across viewports: ${JSON.stringify(fluid)}`);
