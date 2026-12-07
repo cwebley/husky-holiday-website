@@ -592,7 +592,7 @@
         {
           "title": "The Nutcracker",
           "scoreUnit": "Kill-to-death ratio",
-          "scoring": "Total kills divided by total deaths. A deathless player with kills ranks above any finite ratio.",
+          "scoring": "Total kills divided by total deaths.",
           "rows": [
             {
               "rank": 1,
@@ -629,7 +629,7 @@
         {
           "title": "Batteries Not Included",
           "scoreUnit": "Power-weapon kill share",
-          "scoring": "Lowest percentage of total kills made with power weapons. At least one kill is required.",
+          "scoring": "Lowest percentage of total kills made with power weapons.",
           "rows": [
             {
               "rank": 1,
@@ -666,7 +666,7 @@
         {
           "title": "Better to Give",
           "scoreUnit": "Damage dealt-to-taken ratio",
-          "scoring": "Damage dealt divided by damage taken. Dealing damage and taking none ranks above any finite ratio.",
+          "scoring": "Damage dealt divided by damage taken.",
           "rows": [
             {
               "rank": 1,
@@ -814,7 +814,7 @@
         {
           "title": "December Deadeye",
           "scoreUnit": "Shot accuracy",
-          "scoring": "Total shots hit as a percentage of total shots fired. At least one shot is required.",
+          "scoring": "Total shots hit as a percentage of total shots fired.",
           "rows": [
             {
               "rank": 1,
@@ -888,7 +888,7 @@
         {
           "title": "Season's Beatings",
           "scoreUnit": "Melee kill share",
-          "scoring": "Melee kills as a percentage of total kills. At least one kill is required.",
+          "scoring": "Melee kills as a percentage of total kills.",
           "rows": [
             {
               "rank": 1,
@@ -925,7 +925,7 @@
         {
           "title": "Snowball Fight",
           "scoreUnit": "Grenade kill share",
-          "scoring": "Grenade kills as a percentage of total kills. At least one kill is required.",
+          "scoring": "Grenade kills as a percentage of total kills.",
           "rows": [
             {
               "rank": 1,
