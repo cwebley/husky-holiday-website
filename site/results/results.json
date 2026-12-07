@@ -1857,14 +1857,14 @@
             "name": "x Sea Smoke",
             "score": "Killtrocity",
             "game": "Game 6",
-            "payoutCents": 3000
+            "payoutCents": 2000
           },
           {
             "rank": 2,
             "name": "The Furious Moo",
             "score": "Killtrocity",
             "game": "Game 12",
-            "payoutCents": 0
+            "payoutCents": 1000
           },
           {
             "rank": 3,
@@ -1894,14 +1894,14 @@
             "name": "x Sea Smoke",
             "score": "Killtrocity",
             "game": "Game 6",
-            "payoutCents": 3000
+            "payoutCents": 2000
           },
           {
             "rank": 2,
             "name": "The Furious Moo",
             "score": "Killtrocity",
             "game": "Game 12",
-            "payoutCents": 0
+            "payoutCents": 1000
           },
           {
             "rank": 3,
@@ -2014,7 +2014,7 @@
             "score": "11 kills",
             "game": "Game 10",
             "medal": "Killing Frenzy",
-            "payoutCents": 3000
+            "payoutCents": 2000
           },
           {
             "rank": 2,
@@ -2022,7 +2022,7 @@
             "score": "11 kills",
             "game": "Game 18",
             "medal": "Killing Frenzy",
-            "payoutCents": 0
+            "payoutCents": 1000
           },
           {
             "rank": 3,
@@ -2056,7 +2056,7 @@
             "score": "11 kills",
             "game": "Game 10",
             "medal": "Killing Frenzy",
-            "payoutCents": 3000
+            "payoutCents": 2000
           },
           {
             "rank": 2,
@@ -2064,7 +2064,7 @@
             "score": "11 kills",
             "game": "Game 18",
             "medal": "Killing Frenzy",
-            "payoutCents": 0
+            "payoutCents": 1000
           },
           {
             "rank": 3,

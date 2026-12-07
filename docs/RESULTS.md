@@ -18,7 +18,7 @@ For the other awards, show ranks through fifth, including ties. Don't invent sec
 | Individual standings | $100, $50, $25, $10, $5 for first through fifth |
 | Ordinary bonuses and The North Poll | $2 first-place pot; $1 second-place pot. Only positive scores earn a prize. On ordinary boards a positive first-place tie pools both prizes ($3). Split among tied entries, then between members of a pair. |
 | HART Good Sportsman | $33 for each of the three tied winners. No runner-up prize. |
-| Highest Multikill and Highest Killstreak | $30 for the winner of each record. No runner-up prize. |
+| Highest Multikill and Highest Killstreak | $20 for first and $10 for second on each board. |
 
 Medal art: Halo Infinite game icons via [Halopedia’s medal list](https://www.halopedia.org/List_of_Halo_Infinite_medals), stored locally in `site/images/medals/`. Double Kill represents the multikill category, not a restriction on which tiers count.
 
