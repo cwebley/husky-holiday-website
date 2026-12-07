@@ -68,6 +68,19 @@
 /* Keep room captions aligned with the text column, without boxing in the scene. */
 [data-band] { width: min(1200px, 100%); box-sizing: border-box; margin-inline: auto; }
 .map-photo { box-shadow: inset 0 0 0 1px rgba(0,0,0,.2); }
+.map-closure { position: relative; isolation: isolate; overflow: hidden; }
+.map-closure .map-photo { filter: saturate(.55); }
+.map-closure::before, .map-closure::after {
+  content: ''; position: absolute; z-index: 1; top: 50%; left: -25%; width: 150%; height: 9px;
+  background: repeating-linear-gradient(125deg, #f7c43c 0 11px, #30281c 11px 15px);
+  transform: translateY(-50%) rotate(32deg);
+}
+.map-closure::after { transform: translateY(-50%) rotate(-32deg); }
+.map-closure__sign {
+  position: absolute; z-index: 2; top: 50%; left: 3%; right: 3%; transform: translateY(-50%) rotate(-3deg);
+  padding: 4px 2px; border: 1px solid #423112; background: #ffda61; color: #261d0e;
+  font: bold 12px/1.12 system-ui, sans-serif; text-align: center; text-wrap: balance;
+}
 .map-new-plaque {
   position: absolute;
   top: 24px;
