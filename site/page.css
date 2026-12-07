@@ -134,6 +134,11 @@ body {
 }
 
 .site-nav__results:hover { text-decoration: underline; }
+.site-nav__results[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .3em;
+}
 
 /* Shared frosted surfaces and links styled as buttons. */
 .panel,
