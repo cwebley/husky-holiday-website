@@ -112,7 +112,12 @@
   box-shadow: 0 .5rem 1.3rem rgb(0 0 0 / 12%);
 }
 .award-grid { container-type: inline-size; }
-#flag-awards, #combat-awards { container-type: inline-size; }
+#flag-awards, #combat-awards, #event-awards { container-type: inline-size; }
+/* With two columns, the wide Snowmies opener leaves the last card alone. */
+@container (41rem <= width < 62rem) {
+  #bonus-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #bonus-grid-3 > :last-child { grid-column: 1 / -1; }
+}
 /* In the three-card layout, finish the 16 combat awards with two pairs. */
 @container (62rem <= width < 83rem) {
   #bonus-grid-2 { grid-template-columns: repeat(6, minmax(0, 1fr)); }

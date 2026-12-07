@@ -126,7 +126,7 @@
     let rows = record ? board.playerBests : board.rows;
     if (title === 'Carol Caller' && rows[0]?.rank === 1 && rows.length > 2 &&
         rows.slice(1).every(row => row.rank === 2 && row.score === '0%' && row.payoutCents === 0)) {
-      rows = [rows[0], { ...rows[1], name: 'Everyone else' }];
+      rows = [rows[0], { ...rows[1], name: 'Literally everyone else' }];
     }
     const card = node(showHeading ? 'article' : 'div', null, showHeading ? 'award-card' : 'award-feature__board');
     const heading = node('div', null, 'award-card__heading');
@@ -189,11 +189,14 @@
     for (const [i, group] of results.bonusGroups.entries()) {
       $('bonus-title-' + (i + 1)).textContent = i === 0 ? 'Flag awards' : group.title;
       const ordinary = [];
+      let lastCard;
       for (const board of group.boards) {
         if (mapPhotos[board.title]) legends.push(board);
         else if (board.title === 'Snowmies') ordinary.unshift(award(board));
+        else if (board.title === 'Snow Angels') lastCard = award(board);
         else ordinary.push(award(board));
       }
+      if (lastCard) ordinary.push(lastCard);
       $('bonus-grid-' + (i + 1)).replaceChildren(...ordinary);
     }
     $('legend-rules').textContent = legends[0]?.scoring ?? '';

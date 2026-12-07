@@ -1533,7 +1533,7 @@
         {
           "title": "Head Elf",
           "scoreUnit": "Captain credits per game",
-          "scoring": "Before each game, highest flag differential on each team earns one credit. Total kills break ties; if still tied, no credit is awarded.",
+          "scoring": "Before each game, the player on each team with the highest flag differential earns one Captain credit. The team’s voice channel takes that player’s name. Total kills break a tie. If kills are tied too, no one on that team earns the credit.",
           "rows": [
             {
               "rank": 1,

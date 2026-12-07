@@ -91,7 +91,10 @@ try {
         const tracks = style.gridTemplateColumns.split(' ').map(parseFloat);
         const card = grid.querySelector('.award-card--wide');
         const expectedWidth = tracks[0] + (tracks.length > 1 ? tracks[1] + parseFloat(style.columnGap) : 0);
-        return card.querySelector('h3').textContent === 'Snowmies' && Math.abs(card.offsetWidth - expectedWidth) < 1;
+        const last = grid.lastElementChild;
+        return last.querySelector('h3').textContent === 'Snow Angels' &&
+          Math.abs(last.offsetWidth - (tracks.length === 2 ? grid.clientWidth : tracks[0])) < 1 &&
+          card.querySelector('h3').textContent === 'Snowmies' && Math.abs(card.offsetWidth - expectedWidth) < 1;
       })()`), `Snowmies spans two columns when available at ${width}px`);
       assert(await evaluate(`[...document.querySelectorAll('.award-grid')].every(grid => {
         const rows = new Map();
@@ -135,11 +138,11 @@ try {
       Array.from(grid.querySelectorAll('article'), card => [card.querySelector('h3').textContent,
         card.querySelector('.award-card__heading p').textContent, card.querySelector('.award-card__unit').textContent,
         card.querySelectorAll('tbody tr').length]))`), expected.bonusGroups.map(group => group.boards.filter(b => !b.title.startsWith('Local Legend:'))
-      .sort((a, b) => Number(b.title === 'Snowmies') - Number(a.title === 'Snowmies')).map(board =>
+      .sort((a, b) => Number(b.title === 'Snowmies') - Number(a.title === 'Snowmies') || Number(a.title === 'Snow Angels') - Number(b.title === 'Snow Angels')).map(board =>
       [board.title, board.scoring, board.scoreUnit, board.title === 'Carol Caller' ? 2 : board.rows.length])));
     assert.deepEqual(await evaluate(`Array.from([...document.querySelectorAll('#bonus-grid-3 article')]
       .find(card => card.querySelector('h3').textContent === 'Carol Caller').querySelectorAll('tbody .cell-name'), cell => cell.textContent)`),
-      ['TheExFactor23', 'Everyone else']);
+      ['TheExFactor23', 'Literally everyone else']);
     const legends = expected.bonusGroups[0].boards.filter(board => board.title.startsWith('Local Legend: '));
     assert.deepEqual(await evaluate(`Array.from(document.querySelectorAll('.legend-card'), card => [
       card.querySelector('h3').textContent, card.hasAttribute('data-reversed'),
