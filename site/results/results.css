@@ -93,6 +93,14 @@
   border-radius: clamp(1rem, 3vw, 1.75rem);
 }
 .results-standings { background: #112d40; }
+.results-standings .standings-credit {
+  flex: 0 1 15rem;
+  margin: 0;
+  border-inline-start: 2px solid var(--results-line);
+  padding-inline-start: .8rem;
+  font-size: .875rem;
+  line-height: 1.45;
+}
 .results-total { margin-top: .5rem; color: var(--color-light); font-weight: 800; }
 
 .award-grid, .heatwave-grid {
@@ -285,6 +293,13 @@
   .results-hero__crest { display: none; }
   .results-section, .results-hero, .results-page main { scroll-margin-top: .75rem; }
   .results-section__heading { gap: .65rem; }
+  .results-standings .standings-credit {
+    margin-inline-start: auto;
+    text-align: end;
+    border-inline-start: 0;
+    border-inline-end: 2px solid var(--results-line);
+    padding-inline: 0 .8rem;
+  }
   .results-table--feature .col-prize { width: 19%; }
 }
 
