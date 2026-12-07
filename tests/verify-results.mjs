@@ -160,6 +160,8 @@ try {
       }
       return new Set(colors.values()).size === 3;
     })()`), 'Gold row highlights distinguish first prizes, other prizes and unpaid rows');
+    assert.deepEqual(await evaluate(`Array.from(document.querySelectorAll('.results-sponsors a'), a => [a.textContent, a.href])`),
+      [['Judy Dempcy Homes', 'https://www.jdhrealestate.com/'], ['HART', 'https://hartinc.com/']]);
     const tiedHART = await evaluate(`Array.from(document.querySelectorAll('#hart tbody tr'), tr =>
       [tr.querySelector('.cell-rank').firstChild.firstChild.textContent,
       tr.querySelector('.cell-rank .results-sr-only')?.textContent.trim(),
