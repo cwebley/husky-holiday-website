@@ -125,6 +125,16 @@ body {
 
 .site-nav__section:hover { color: var(--color-light); }
 
+.site-nav__results {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.site-nav__results:hover { text-decoration: underline; }
+
 /* Shared frosted surfaces and links styled as buttons. */
 .panel,
 .button,
@@ -556,9 +566,17 @@ summary::-webkit-details-marker { display: none; }
 
 @media (max-width: 43.75rem) {
   .site-brand { max-width: 100%; font-size: var(--step-1); }
-  .site-nav { min-width: 0; max-width: 100%; }
+  .site-nav { --gutter: var(--space-xs); min-width: 0; max-width: 100%; }
   .site-nav__section { display: none; }
+  .site-nav .button--compact { padding-inline: 0.25em; }
   .hero__rosette { width: clamp(2.5rem, 13vw, 3.25rem); }
+}
+
+@media (max-width: 26.875rem) {
+  .hero__inner { gap: var(--space-m); padding-block-start: var(--space-l); }
+  .hero__title { font-size: min(var(--page-display-size), 26vw); text-fit: none; }
+  .hero__rosette { top: 58%; }
+  .date-survey { --flow-space: var(--space-xs); }
 }
 
 /* A wrapped, enlarged header must not obscure the content being read. */

@@ -4,6 +4,7 @@ import { readdirSync, readFileSync, lstatSync, existsSync } from 'node:fs';
 import { resolve, dirname, extname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 
 const root = fileURLToPath(new URL('../site/', import.meta.url));
 const files = [];
@@ -17,6 +18,9 @@ function walk(dir) {
   }
 }
 walk(root);
+for (const name of ['north-poll', 'sportsman', 'brad', 'live']) {
+  assert(!files.includes(resolve(root, `stream-overlay/${name}.json`)), `Do not publish the local ${name} stream snapshot`);
+}
 for (const file of files) {
   if (!['.html', '.css', '.svg'].includes(extname(file))) continue;
   const source = readFileSync(file, 'utf8');
@@ -48,4 +52,9 @@ assert.equal(readFileSync(resolve(root, 'CNAME'), 'utf8').trim(), 'huskyholiday.
 const card = readFileSync(resolve(root, 'images/social-card.png'));
 assert.equal(card.readUInt32BE(16), 1200);
 assert.equal(card.readUInt32BE(20), 630);
+// Diagnostics are optional and not part of the results release. If included, check the full set.
+if (['diagnostics', 'test1', 'test2', 'test3', 'test4'].some(dir => existsSync(resolve(root, dir)))) {
+  execFileSync(process.execPath, [fileURLToPath(new URL('./generate-diagnostics.mjs', import.meta.url)), '--check'], { stdio: 'inherit' });
+  execFileSync(process.execPath, [fileURLToPath(new URL('./generate-css-scene.mjs', import.meta.url)), '--check'], { stdio: 'inherit' });
+}
 console.log(`PASS ${files.length} public files: local assets, metadata, unlinked archive, preserved 2025 and overlays`);

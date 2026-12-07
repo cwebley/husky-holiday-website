@@ -1,0 +1,2192 @@
+{
+  "revision": 48,
+  "standings": [
+    {
+      "rank": 1,
+      "name": "i chan i",
+      "wins": 6,
+      "losses": 3,
+      "ties": 4,
+      "gamesPlayed": 13,
+      "differential": 11,
+      "qualified": true,
+      "payoutCents": 10000
+    },
+    {
+      "rank": 2,
+      "name": "MythicalTie308",
+      "wins": 6,
+      "losses": 4,
+      "ties": 3,
+      "gamesPlayed": 13,
+      "differential": 8,
+      "qualified": true,
+      "payoutCents": 5000
+    },
+    {
+      "rank": 3,
+      "name": "Towey",
+      "wins": 6,
+      "losses": 2,
+      "ties": 5,
+      "gamesPlayed": 13,
+      "differential": 7,
+      "qualified": true,
+      "payoutCents": 2500
+    },
+    {
+      "rank": 4,
+      "name": "victory is back",
+      "wins": 6,
+      "losses": 3,
+      "ties": 2,
+      "gamesPlayed": 11,
+      "differential": 6,
+      "qualified": true,
+      "payoutCents": 1000
+    },
+    {
+      "rank": 5,
+      "name": "TheExFactor23",
+      "wins": 4,
+      "losses": 3,
+      "ties": 6,
+      "gamesPlayed": 13,
+      "differential": 4,
+      "qualified": true,
+      "payoutCents": 500
+    },
+    {
+      "rank": 6,
+      "name": "The Furious Moo",
+      "wins": 4,
+      "losses": 4,
+      "ties": 3,
+      "gamesPlayed": 11,
+      "differential": 3,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 6,
+      "name": "Teemore",
+      "wins": 4,
+      "losses": 3,
+      "ties": 5,
+      "gamesPlayed": 12,
+      "differential": 3,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 8,
+      "name": "Deve N",
+      "wins": 4,
+      "losses": 2,
+      "ties": 6,
+      "gamesPlayed": 12,
+      "differential": 2,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 8,
+      "name": "Fat Batman9000",
+      "wins": 4,
+      "losses": 2,
+      "ties": 3,
+      "gamesPlayed": 9,
+      "differential": 2,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 10,
+      "name": "Ch3ckmate313",
+      "wins": 3,
+      "losses": 3,
+      "ties": 4,
+      "gamesPlayed": 10,
+      "differential": 1,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 11,
+      "name": "x Sea Smoke",
+      "wins": 4,
+      "losses": 3,
+      "ties": 4,
+      "gamesPlayed": 11,
+      "differential": -2,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 12,
+      "name": "BC FourthString",
+      "wins": 2,
+      "losses": 5,
+      "ties": 4,
+      "gamesPlayed": 11,
+      "differential": -4,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 13,
+      "name": "reScrof",
+      "wins": 2,
+      "losses": 5,
+      "ties": 4,
+      "gamesPlayed": 11,
+      "differential": -9,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 14,
+      "name": "HolidayForHire",
+      "wins": 1,
+      "losses": 6,
+      "ties": 4,
+      "gamesPlayed": 11,
+      "differential": -10,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 15,
+      "name": "Rob Quarters",
+      "wins": 2,
+      "losses": 6,
+      "ties": 4,
+      "gamesPlayed": 12,
+      "differential": -11,
+      "qualified": true,
+      "payoutCents": 0
+    },
+    {
+      "rank": 15,
+      "name": "CodaxxArrived",
+      "wins": 2,
+      "losses": 6,
+      "ties": 3,
+      "gamesPlayed": 11,
+      "differential": -11,
+      "qualified": true,
+      "payoutCents": 0
+    }
+  ],
+  "bonusGroups": [
+    {
+      "title": "Flags & map play",
+      "boards": [
+        {
+          "title": "Santa's Delivery Service",
+          "scoreUnit": "Flag-running points per CTF game",
+          "scoring": "Flag offense: who does the most to bring the enemy flag home? Steals, carries and captures all contribute to a player’s average per CTF game.\n\n5 points for a flag steal; 3 for a Flag Joust; 2 for a capture, capture assist, killing a flag returner or getting a kill while carrying the flag; 1 for a grab; and half a point per second carrying the flag.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Fat Batman9000",
+              "score": "25",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "18",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "MythicalTie308",
+              "score": "17",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "TheExFactor23",
+              "score": "15",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "i chan i",
+              "score": "14",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "North Pole Security",
+          "scoreUnit": "Flag-defense points per CTF game",
+          "scoring": "Flag defense: who does the most to keep their own flag home? Stops and returns both contribute to a player’s average per CTF game.\n\n3 points for a Flag Joust; 2 for a flag return or Goal Line Stand; and 1 for securing the flag, killing a flag carrier, getting a kill as the returner or earning Stopped Short.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "MythicalTie308",
+              "score": "6",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "reScrof",
+              "score": "5",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "Rob Quarters",
+              "score": "5",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "The Furious Moo",
+              "score": "5",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Fat Batman9000",
+              "score": "4",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Down the Chimney",
+          "scoreUnit": "Captures per CTF game",
+          "scoring": "Flag captures divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "MythicalTie308",
+              "score": "0.62",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Fat Batman9000",
+              "score": "0.44",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "Towey",
+              "score": "0.38",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "The Furious Moo",
+              "score": "0.36",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Ch3ckmate313",
+              "score": "0.30",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Santa's Little Helper",
+          "scoreUnit": "Capture assists per CTF game",
+          "scoring": "Flag capture assists divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "The Furious Moo",
+              "score": "0.73",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Teemore",
+              "score": "0.67",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "i chan i",
+              "score": "0.62",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "MythicalTie308",
+              "score": "0.54",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "HolidayForHire",
+              "score": "0.27",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "BC FourthString",
+              "score": "0.27",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "victory is back",
+              "score": "0.27",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Return to Sender",
+          "scoreUnit": "Returns per CTF game",
+          "scoring": "Flag returns divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "MythicalTie308",
+              "score": "0.69",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Ch3ckmate313",
+              "score": "0.60",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "reScrof",
+              "score": "0.55",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "CodaxxArrived",
+              "score": "0.55",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Rob Quarters",
+              "score": "0.50",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Local Legend: Ronin",
+          "scoreUnit": "Map win rate",
+          "scoring": "Draws count as half a win. Requires at least 2 games on the map and 5 overall. Ties go to map flag differential, then map K/D.",
+          "rows": [
+            {
+              "mapRecord": "2-0-0",
+              "rank": 1,
+              "name": "victory is back",
+              "score": "100%",
+              "payoutCents": 200
+            },
+            {
+              "mapRecord": "2-0-0",
+              "rank": 2,
+              "name": "i chan i",
+              "score": "100%",
+              "payoutCents": 100
+            },
+            {
+              "mapRecord": "2-0-1",
+              "rank": 3,
+              "name": "Towey",
+              "score": "83.33%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "2-0-1",
+              "rank": 4,
+              "name": "Teemore",
+              "score": "83.33%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "1-0-1",
+              "rank": 5,
+              "name": "Deve N",
+              "score": "75%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Local Legend: Scarlett's Landing",
+          "scoreUnit": "Map win rate",
+          "scoring": "Draws count as half a win. Requires at least 2 games on the map and 5 overall. Ties go to map flag differential, then map K/D.",
+          "rows": [
+            {
+              "mapRecord": "2-0-2",
+              "rank": 1,
+              "name": "MythicalTie308",
+              "score": "75%",
+              "payoutCents": 200
+            },
+            {
+              "mapRecord": "2-0-3",
+              "rank": 2,
+              "name": "TheExFactor23",
+              "score": "70%",
+              "payoutCents": 100
+            },
+            {
+              "mapRecord": "1-0-2",
+              "rank": 3,
+              "name": "The Furious Moo",
+              "score": "66.67%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "1-0-2",
+              "rank": 4,
+              "name": "Ch3ckmate313",
+              "score": "66.67%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "1-0-2",
+              "rank": 5,
+              "name": "i chan i",
+              "score": "66.67%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Local Legend: Pharaoh",
+          "scoreUnit": "Map win rate",
+          "scoring": "Draws count as half a win. Requires at least 2 games on the map and 5 overall. Ties go to map flag differential, then map K/D.",
+          "rows": [
+            {
+              "mapRecord": "3-0-0",
+              "rank": 1,
+              "name": "Towey",
+              "score": "100%",
+              "payoutCents": 200
+            },
+            {
+              "mapRecord": "2-0-0",
+              "rank": 2,
+              "name": "Ch3ckmate313",
+              "score": "100%",
+              "payoutCents": 100
+            },
+            {
+              "mapRecord": "2-0-0",
+              "rank": 3,
+              "name": "x Sea Smoke",
+              "score": "100%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "2-1-0",
+              "rank": 4,
+              "name": "MythicalTie308",
+              "score": "66.67%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "1-1-0",
+              "rank": 5,
+              "name": "The Furious Moo",
+              "score": "50%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Local Legend: Urban Raid",
+          "scoreUnit": "Map win rate",
+          "scoring": "Draws count as half a win. Requires at least 2 games on the map and 5 overall. Ties go to map flag differential, then map K/D.",
+          "rows": [
+            {
+              "mapRecord": "2-0-1",
+              "rank": 1,
+              "name": "victory is back",
+              "score": "83.33%",
+              "payoutCents": 200
+            },
+            {
+              "mapRecord": "2-0-1",
+              "rank": 2,
+              "name": "Fat Batman9000",
+              "score": "83.33%",
+              "payoutCents": 100
+            },
+            {
+              "mapRecord": "2-0-2",
+              "rank": 3,
+              "name": "Deve N",
+              "score": "75%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "1-0-1",
+              "rank": 4,
+              "name": "reScrof",
+              "score": "75%",
+              "payoutCents": 0
+            },
+            {
+              "mapRecord": "2-1-0",
+              "rank": 5,
+              "name": "The Furious Moo",
+              "score": "66.67%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Sleigh Stopper",
+          "scoreUnit": "Flag carriers stopped per game",
+          "scoring": "Enemy flag carriers killed divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Rob Quarters",
+              "score": "1.42",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "x Sea Smoke",
+              "score": "1.36",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "i chan i",
+              "score": "1.15",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "The Furious Moo",
+              "score": "1.09",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "victory is back",
+              "score": "1.09",
+              "payoutCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Combat awards & medal awards",
+      "boards": [
+        {
+          "title": "The Nutcracker",
+          "scoreUnit": "Kill-to-death ratio",
+          "scoring": "Total kills divided by total deaths. A deathless player with kills ranks above any finite ratio.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "1.73",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "1.66",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "i chan i",
+              "score": "1.57",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "Towey",
+              "score": "1.52",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Ch3ckmate313",
+              "score": "1.04",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Batteries Not Included",
+          "scoreUnit": "Power-weapon kill share",
+          "scoring": "Lowest percentage of total kills made with power weapons. At least one kill is required.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "HolidayForHire",
+              "score": "35.92%",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "x Sea Smoke",
+              "score": "36.82%",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "Ch3ckmate313",
+              "score": "37.44%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "Deve N",
+              "score": "38.64%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "victory is back",
+              "score": "39.14%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Better to Give",
+          "scoreUnit": "Damage dealt-to-taken ratio",
+          "scoring": "Damage dealt divided by damage taken. Dealing damage and taking none ranks above any finite ratio.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "1.60",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "1.43",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "i chan i",
+              "score": "1.40",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "Towey",
+              "score": "1.28",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "x Sea Smoke",
+              "score": "1.05",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Stocking Stuffer",
+          "scoreUnit": "Damage dealt per game",
+          "scoring": "Total damage dealt divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "8813",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "i chan i",
+              "score": "7669",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "The Furious Moo",
+              "score": "7387",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "x Sea Smoke",
+              "score": "6064",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Towey",
+              "score": "5943",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Punch Bowl",
+          "scoreUnit": "Damage taken per game",
+          "scoring": "Total damage taken divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "TheExFactor23",
+              "score": "6243",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "reScrof",
+              "score": "5964",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "Ch3ckmate313",
+              "score": "5845",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "MythicalTie308",
+              "score": "5799",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "x Sea Smoke",
+              "score": "5757",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "The Griswold Light Show",
+          "scoreUnit": "Shots fired per game",
+          "scoring": "Total shots fired divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "CodaxxArrived",
+              "score": "824",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "HolidayForHire",
+              "score": "759",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "MythicalTie308",
+              "score": "606",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "x Sea Smoke",
+              "score": "578",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Deve N",
+              "score": "548",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "December Deadeye",
+          "scoreUnit": "Shot accuracy",
+          "scoring": "Total shots hit as a percentage of total shots fired. At least one shot is required.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "52.72%",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "47.93%",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "x Sea Smoke",
+              "score": "44.28%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "Ch3ckmate313",
+              "score": "42.01%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "i chan i",
+              "score": "41.04%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Buy One, Gift One",
+          "scoreUnit": "Multikill medals",
+          "scoring": "Counts every multikill medal from Double Kill through Killionaire, including multiple tiers earned in the same streak.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "i chan i",
+              "score": "113",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "victory is back",
+              "score": "106",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "The Furious Moo",
+              "score": "85",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "Towey",
+              "score": "71",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "x Sea Smoke",
+              "score": "52",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Season's Beatings",
+          "scoreUnit": "Melee kill share",
+          "scoring": "Melee kills as a percentage of total kills. At least one kill is required.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "TheExFactor23",
+              "score": "19.83%",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "MythicalTie308",
+              "score": "18.42%",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "reScrof",
+              "score": "12.10%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "BC FourthString",
+              "score": "11.42%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "x Sea Smoke",
+              "score": "10.04%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Snowball Fight",
+          "scoreUnit": "Grenade kill share",
+          "scoring": "Grenade kills as a percentage of total kills. At least one kill is required.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Deve N",
+              "score": "10.80%",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "HolidayForHire",
+              "score": "9.86%",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "reScrof",
+              "score": "8.87%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "victory is back",
+              "score": "8.31%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Rob Quarters",
+              "score": "7.53%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Some Reassembly Required",
+          "scoreUnit": "Deaths per game",
+          "scoring": "Total deaths divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "TheExFactor23",
+              "score": "23.92",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "reScrof",
+              "score": "23.82",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "MythicalTie308",
+              "score": "22.46",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "x Sea Smoke",
+              "score": "21.27",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "CodaxxArrived",
+              "score": "21.09",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Elf-Inflicted",
+          "scoreUnit": "Self-inflicted deaths per game",
+          "scoring": "Total self-inflicted deaths divided by counted games.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "BC FourthString",
+              "score": "0.36",
+              "payoutCents": 150,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 2
+              }
+            },
+            {
+              "rank": 1,
+              "name": "reScrof",
+              "score": "0.36",
+              "payoutCents": 150,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 2
+              }
+            },
+            {
+              "rank": 3,
+              "name": "Fat Batman9000",
+              "score": "0.33",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "victory is back",
+              "score": "0.27",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Deve N",
+              "score": "0.25",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Bubble Wrap",
+          "scoreUnit": "Boom Block medals",
+          "scoring": "Put up a portable shield called a Drop Wall in time to block an incoming shot, like a rocket. Each Boom Block medal earns one point.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "10",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "6",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "TheExFactor23",
+              "score": "5",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "MythicalTie308",
+              "score": "5",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Rob Quarters",
+              "score": "4",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Naughty List Reversal",
+          "scoreUnit": "Reversal medals",
+          "scoring": "An opponent attacks you first, but you turn the fight around and take them out. Each Reversal medal earns one point.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "6",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Fat Batman9000",
+              "score": "3",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "The Furious Moo",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "x Sea Smoke",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "i chan i",
+              "score": "1",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Ch3ckmate313",
+              "score": "1",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Deve N",
+              "score": "1",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "BC FourthString",
+              "score": "1",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "TheExFactor23",
+              "score": "1",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "MythicalTie308",
+              "score": "1",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Ghost of Xmas Past",
+          "scoreUnit": "From the Grave medals",
+          "scoring": "Take out an opponent after you die, for example with a grenade you threw just before they got you. Each From the Grave medal earns one point.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "TheExFactor23",
+              "score": "6",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "i chan i",
+              "score": "4",
+              "payoutCents": 20,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 5
+              }
+            },
+            {
+              "rank": 2,
+              "name": "Towey",
+              "score": "4",
+              "payoutCents": 20,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 5
+              }
+            },
+            {
+              "rank": 2,
+              "name": "victory is back",
+              "score": "4",
+              "payoutCents": 20,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 5
+              }
+            },
+            {
+              "rank": 2,
+              "name": "CodaxxArrived",
+              "score": "4",
+              "payoutCents": 20,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 5
+              }
+            },
+            {
+              "rank": 2,
+              "name": "x Sea Smoke",
+              "score": "4",
+              "payoutCents": 20,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 5
+              }
+            }
+          ]
+        },
+        {
+          "title": "Krampus Says No",
+          "scoreUnit": "Whiplash medals",
+          "scoring": "Counts every Whiplash medal earned for killing a grappling enemy.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "6",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "4",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "Ch3ckmate313",
+              "score": "3",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "Towey",
+              "score": "3",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Teemore",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "CodaxxArrived",
+              "score": "2",
+              "payoutCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teamwork & streaks",
+      "boards": [
+        {
+          "title": "Carol Caller",
+          "scoreUnit": "Callout assist share",
+          "scoring": "Callout assists as a percentage of all assists. At least one assist is required.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "TheExFactor23",
+              "score": "0.93%",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "i chan i",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "Ch3ckmate313",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "Deve N",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "Rob Quarters",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "HolidayForHire",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "Teemore",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "Towey",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "BC FourthString",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "reScrof",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "Fat Batman9000",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "victory is back",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "MythicalTie308",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "CodaxxArrived",
+              "score": "0%",
+              "payoutCents": 0
+            },
+            {
+              "rank": 2,
+              "name": "x Sea Smoke",
+              "score": "0%",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Snowball Effect",
+          "scoreUnit": "Consecutive wins",
+          "scoring": "A draw or loss breaks the streak. Games you sit out do not.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "4",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "i chan i",
+              "score": "3",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "Deve N",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "The Furious Moo",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "Teemore",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "Towey",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "BC FourthString",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "Fat Batman9000",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "TheExFactor23",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "MythicalTie308",
+              "score": "2",
+              "payoutCents": 0
+            },
+            {
+              "rank": 3,
+              "name": "CodaxxArrived",
+              "score": "2",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Cold Snap",
+          "scoreUnit": "Consecutive losses",
+          "scoring": "A draw or win breaks the streak. Games you sit out do not.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Rob Quarters",
+              "score": "5",
+              "payoutCents": 150,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 2
+              }
+            },
+            {
+              "rank": 1,
+              "name": "HolidayForHire",
+              "score": "5",
+              "payoutCents": 150,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 2
+              }
+            },
+            {
+              "rank": 3,
+              "name": "BC FourthString",
+              "score": "4",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "reScrof",
+              "score": "3",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "CodaxxArrived",
+              "score": "3",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "The Great Thaw",
+          "scoreUnit": "Flags of deficit overcome",
+          "scoring": "The deepest running flag deficit among players who recovered to finish at zero or better.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "6",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Deve N",
+              "score": "3",
+              "payoutCents": 25,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 4
+              }
+            },
+            {
+              "rank": 2,
+              "name": "The Furious Moo",
+              "score": "3",
+              "payoutCents": 25,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 4
+              }
+            },
+            {
+              "rank": 2,
+              "name": "Teemore",
+              "score": "3",
+              "payoutCents": 25,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 4
+              }
+            },
+            {
+              "rank": 2,
+              "name": "Fat Batman9000",
+              "score": "3",
+              "payoutCents": 25,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 4
+              }
+            }
+          ]
+        },
+        {
+          "title": "Head Elf",
+          "scoreUnit": "Captain credits per game",
+          "scoring": "Before each game, highest flag differential on each team earns one credit. Total kills break ties; if still tied, no credit is awarded.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "i chan i",
+              "score": "0.85",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Towey",
+              "score": "0.46",
+              "payoutCents": 50,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 2
+              }
+            },
+            {
+              "rank": 2,
+              "name": "MythicalTie308",
+              "score": "0.46",
+              "payoutCents": 50,
+              "payoutSplit": {
+                "potCents": 100,
+                "entries": 2
+              }
+            },
+            {
+              "rank": 4,
+              "name": "Ch3ckmate313",
+              "score": "0.30",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "x Sea Smoke",
+              "score": "0.18",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Snowmies",
+          "scoreUnit": "Percentage points gained",
+          "scoring": "Who plays better together? Compare each partner’s win rate together versus apart. The score is the smaller of the two gains.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Deve N + MythicalTie308",
+              "score": "+43.06 pts",
+              "members": [
+                "Deve N",
+                "MythicalTie308"
+              ],
+              "payoutCents": 200,
+              "payoutLabel": "$2 per pair ($1 each)"
+            },
+            {
+              "rank": 2,
+              "name": "TheExFactor23 + x Sea Smoke",
+              "score": "+38.33 pts",
+              "members": [
+                "TheExFactor23",
+                "x Sea Smoke"
+              ],
+              "payoutCents": 100,
+              "payoutLabel": "$1 per pair ($0.50 each)"
+            },
+            {
+              "rank": 3,
+              "name": "i chan i + MythicalTie308",
+              "score": "+37.50 pts",
+              "members": [
+                "i chan i",
+                "MythicalTie308"
+              ],
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "Deve N + The Furious Moo",
+              "score": "+33.33 pts",
+              "members": [
+                "Deve N",
+                "The Furious Moo"
+              ],
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "i chan i + Towey",
+              "score": "+31.94 pts",
+              "members": [
+                "i chan i",
+                "Towey"
+              ],
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Towey + Fat Batman9000",
+              "score": "+31.94 pts",
+              "members": [
+                "Towey",
+                "Fat Batman9000"
+              ],
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Towey + victory is back",
+              "score": "+31.94 pts",
+              "members": [
+                "Towey",
+                "victory is back"
+              ],
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Snow Angels",
+          "scoreUnit": "Guardian Angel medals",
+          "scoring": "Save a teammate’s life from far away to earn a Guardian Angel medal. Each medal counts as one point.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "Towey",
+              "score": "6",
+              "payoutCents": 100,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 3
+              }
+            },
+            {
+              "rank": 1,
+              "name": "victory is back",
+              "score": "6",
+              "payoutCents": 100,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 3
+              }
+            },
+            {
+              "rank": 1,
+              "name": "MythicalTie308",
+              "score": "6",
+              "payoutCents": 100,
+              "payoutSplit": {
+                "potCents": 300,
+                "entries": 3
+              }
+            },
+            {
+              "rank": 4,
+              "name": "The Furious Moo",
+              "score": "5",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "i chan i",
+              "score": "3",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Rob Quarters",
+              "score": "3",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "Fat Batman9000",
+              "score": "3",
+              "payoutCents": 0
+            }
+          ]
+        },
+        {
+          "title": "Light 'Em Up, Rudolph!",
+          "scoreUnit": "Odin's Raven medals",
+          "scoring": "Detect at least 3 enemies with a single Threat Sensor to earn an Odin's Raven medal. Each medal counts as one point.",
+          "rows": [
+            {
+              "rank": 1,
+              "name": "i chan i",
+              "score": "28",
+              "payoutCents": 200
+            },
+            {
+              "rank": 2,
+              "name": "Rob Quarters",
+              "score": "16",
+              "payoutCents": 100
+            },
+            {
+              "rank": 3,
+              "name": "The Furious Moo",
+              "score": "13",
+              "payoutCents": 0
+            },
+            {
+              "rank": 4,
+              "name": "reScrof",
+              "score": "12",
+              "payoutCents": 0
+            },
+            {
+              "rank": 5,
+              "name": "victory is back",
+              "score": "10",
+              "payoutCents": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "northPoll": {
+    "title": "The North Poll",
+    "boards": [
+      {
+        "title": "The North Poll",
+        "scoreUnit": "Pick points",
+        "scoring": "Add net points across credited polls. A pick stakes 1 point. Correct picks split the pot; a lone correct voter earns half a point. Draws cost nothing.",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "HolidayForHire",
+            "score": "11/4 pick points",
+            "pollsParticipated": 3,
+            "payoutCents": 200
+          },
+          {
+            "rank": 2,
+            "name": "Ch3ckmate313",
+            "score": "5/4 pick points",
+            "pollsParticipated": 4,
+            "payoutCents": 100
+          },
+          {
+            "rank": 3,
+            "name": "BC FourthString",
+            "score": "1 pick points",
+            "pollsParticipated": 3,
+            "payoutCents": 0
+          },
+          {
+            "rank": 4,
+            "name": "Teemore",
+            "score": "1/2 pick points",
+            "pollsParticipated": 2,
+            "payoutCents": 0
+          },
+          {
+            "rank": 5,
+            "name": "i chan i",
+            "score": "0 pick points",
+            "pollsParticipated": 1,
+            "payoutCents": 0
+          }
+        ]
+      }
+    ]
+  },
+  "hart": {
+    "title": "HART Good Sportsman Award",
+    "boards": [
+      {
+        "title": "HART Good Sportsman Award",
+        "scoreUnit": "Sportsmanship votes",
+        "scoring": "The winners share a $100 pot.",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "x Sea Smoke",
+            "score": "5 votes",
+            "payoutCents": 3300
+          },
+          {
+            "rank": 1,
+            "name": "HolidayForHire",
+            "score": "5 votes",
+            "payoutCents": 3300
+          },
+          {
+            "rank": 1,
+            "name": "Teemore",
+            "score": "5 votes",
+            "payoutCents": 3300
+          },
+          {
+            "rank": 4,
+            "name": "BC FourthString",
+            "score": "3 votes",
+            "payoutCents": 0
+          },
+          {
+            "rank": 4,
+            "name": "TheExFactor23",
+            "score": "3 votes",
+            "payoutCents": 0
+          }
+        ]
+      }
+    ]
+  },
+  "heatwave": {
+    "title": "Winter Heatwave Awards",
+    "boards": [
+      {
+        "title": "Highest Multikill",
+        "scoreUnit": "Multikill medal tier",
+        "scoring": "Highest single multikill medal tier. Each player places once. For equal records, the earlier counted game places higher. Equal records in the same game share a rank.",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "x Sea Smoke",
+            "score": "Killtrocity",
+            "game": "Game 6",
+            "payoutCents": 3000
+          },
+          {
+            "rank": 2,
+            "name": "The Furious Moo",
+            "score": "Killtrocity",
+            "game": "Game 12",
+            "payoutCents": 0
+          },
+          {
+            "rank": 3,
+            "name": "i chan i",
+            "score": "Killtacular",
+            "game": "Game 10",
+            "payoutCents": 0
+          },
+          {
+            "rank": 4,
+            "name": "Towey",
+            "score": "Killtacular",
+            "game": "Game 17",
+            "payoutCents": 0
+          },
+          {
+            "rank": 5,
+            "name": "TheExFactor23",
+            "score": "Overkill",
+            "game": "Game 4",
+            "payoutCents": 0
+          }
+        ],
+        "playerBests": [
+          {
+            "rank": 1,
+            "name": "x Sea Smoke",
+            "score": "Killtrocity",
+            "game": "Game 6",
+            "payoutCents": 3000
+          },
+          {
+            "rank": 2,
+            "name": "The Furious Moo",
+            "score": "Killtrocity",
+            "game": "Game 12",
+            "payoutCents": 0
+          },
+          {
+            "rank": 3,
+            "name": "i chan i",
+            "score": "Killtacular",
+            "game": "Game 10",
+            "payoutCents": 0
+          },
+          {
+            "rank": 4,
+            "name": "Towey",
+            "score": "Killtacular",
+            "game": "Game 17",
+            "payoutCents": 0
+          },
+          {
+            "rank": 5,
+            "name": "TheExFactor23",
+            "score": "Overkill",
+            "game": "Game 4",
+            "payoutCents": 0
+          },
+          {
+            "rank": 6,
+            "name": "Rob Quarters",
+            "score": "Overkill",
+            "game": "Game 6",
+            "payoutCents": 0
+          },
+          {
+            "rank": 7,
+            "name": "Ch3ckmate313",
+            "score": "Overkill",
+            "game": "Game 7",
+            "payoutCents": 0
+          },
+          {
+            "rank": 8,
+            "name": "Fat Batman9000",
+            "score": "Overkill",
+            "game": "Game 15",
+            "payoutCents": 0
+          },
+          {
+            "rank": 9,
+            "name": "victory is back",
+            "score": "Overkill",
+            "game": "Game 16",
+            "payoutCents": 0
+          },
+          {
+            "rank": 10,
+            "name": "MythicalTie308",
+            "score": "Overkill",
+            "game": "Game 18",
+            "payoutCents": 0
+          },
+          {
+            "rank": 11,
+            "name": "Teemore",
+            "score": "Overkill",
+            "game": "Game 19",
+            "payoutCents": 0
+          },
+          {
+            "rank": 12,
+            "name": "BC FourthString",
+            "score": "Overkill",
+            "game": "Game 21",
+            "payoutCents": 0
+          },
+          {
+            "rank": 13,
+            "name": "Deve N",
+            "score": "Triple Kill",
+            "game": "Game 6",
+            "payoutCents": 0
+          },
+          {
+            "rank": 14,
+            "name": "HolidayForHire",
+            "score": "Triple Kill",
+            "game": "Game 12",
+            "payoutCents": 0
+          },
+          {
+            "rank": 14,
+            "name": "CodaxxArrived",
+            "score": "Triple Kill",
+            "game": "Game 12",
+            "payoutCents": 0
+          },
+          {
+            "rank": 16,
+            "name": "reScrof",
+            "score": "Triple Kill",
+            "game": "Game 18",
+            "payoutCents": 0
+          }
+        ]
+      },
+      {
+        "title": "Highest Killstreak",
+        "scoreUnit": "Kills in one spree",
+        "scoring": "Most kills in one unbroken spree. Each player places once. For equal records, the earlier counted game places higher. Equal records in the same game share a rank.",
+        "rows": [
+          {
+            "rank": 1,
+            "name": "i chan i",
+            "score": "11 kills",
+            "game": "Game 10",
+            "medal": "Killing Frenzy",
+            "payoutCents": 3000
+          },
+          {
+            "rank": 2,
+            "name": "The Furious Moo",
+            "score": "11 kills",
+            "game": "Game 18",
+            "medal": "Killing Frenzy",
+            "payoutCents": 0
+          },
+          {
+            "rank": 3,
+            "name": "victory is back",
+            "score": "9 kills",
+            "game": "Game 15",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 4,
+            "name": "BC FourthString",
+            "score": "8 kills",
+            "game": "Game 1",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 5,
+            "name": "Towey",
+            "score": "8 kills",
+            "game": "Game 15",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          }
+        ],
+        "playerBests": [
+          {
+            "rank": 1,
+            "name": "i chan i",
+            "score": "11 kills",
+            "game": "Game 10",
+            "medal": "Killing Frenzy",
+            "payoutCents": 3000
+          },
+          {
+            "rank": 2,
+            "name": "The Furious Moo",
+            "score": "11 kills",
+            "game": "Game 18",
+            "medal": "Killing Frenzy",
+            "payoutCents": 0
+          },
+          {
+            "rank": 3,
+            "name": "victory is back",
+            "score": "9 kills",
+            "game": "Game 15",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 4,
+            "name": "BC FourthString",
+            "score": "8 kills",
+            "game": "Game 1",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 5,
+            "name": "Towey",
+            "score": "8 kills",
+            "game": "Game 15",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 6,
+            "name": "Rob Quarters",
+            "score": "7 kills",
+            "game": "Game 18",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 7,
+            "name": "x Sea Smoke",
+            "score": "6 kills",
+            "game": "Game 6",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 8,
+            "name": "Ch3ckmate313",
+            "score": "6 kills",
+            "game": "Game 7",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 8,
+            "name": "MythicalTie308",
+            "score": "6 kills",
+            "game": "Game 7",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 10,
+            "name": "Deve N",
+            "score": "6 kills",
+            "game": "Game 23",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 11,
+            "name": "Teemore",
+            "score": "5 kills",
+            "game": "Game 4",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 12,
+            "name": "Fat Batman9000",
+            "score": "5 kills",
+            "game": "Game 13",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 13,
+            "name": "TheExFactor23",
+            "score": "5 kills",
+            "game": "Game 14",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 14,
+            "name": "HolidayForHire",
+            "score": "5 kills",
+            "game": "Game 16",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 15,
+            "name": "CodaxxArrived",
+            "score": "5 kills",
+            "game": "Game 18",
+            "medal": "Killing Spree",
+            "payoutCents": 0
+          },
+          {
+            "rank": 16,
+            "name": "reScrof",
+            "score": "3 kills",
+            "game": "Game 1",
+            "payoutCents": 0
+          }
+        ]
+      }
+    ]
+  },
+  "totals": {
+    "standingsCents": 19000,
+    "bonusesCents": 10100,
+    "northPollCents": 300,
+    "hartCents": 9900,
+    "heatwaveCents": 6000,
+    "totalCents": 45300
+  }
+}

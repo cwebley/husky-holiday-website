@@ -1,0 +1,141 @@
+:root { color: var(--color-light); font: 22px/1.2 var(--font-base); color-scheme: dark; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, p { margin: 0; }
+h1, h2 { font-family: var(--font-heading); }
+h1 { font-size: 52px; }
+#overlay { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+#overlay:not(.lineup) { padding: 4vh 5vw; background: radial-gradient(ellipse at 20% 0%, #235477, transparent 65%), linear-gradient(145deg, var(--ground), #071724 82%); }
+.panel { position: relative; border: 1px solid #ffdeb95c; border-radius: 20px; padding: 24px 32px; background: #081d2dea; }
+#overlay:not(.lineup) .panel { min-height: 92vh; }
+header { display: flex; align-items: center; gap: 20px; }
+header > img { flex-shrink: 0; }
+#sponsor:not([hidden]) { display: flex; align-items: center; gap: 16px; margin-inline-start: auto; text-align: right; }
+#sponsor p { color: var(--accent); font-size: clamp(14px, 2.7vh, 22px); font-weight: 900; }
+#sponsor img { width: clamp(64px, 15vh, 112px); height: auto; padding: 3px; border-radius: 10px; background: #fff; }
+.eyebrow, #demo { text-transform: uppercase; color: var(--accent); font-weight: 900; letter-spacing: .14em; font-size: 16px; }
+#status { color: var(--muted); margin: 6px 0 14px; font-size: 18px; }
+#demo { position: absolute; right: 22px; top: 18px; }
+.snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.snow i { position: absolute; top: -8px; width: var(--size); height: var(--size); background: #fff7eaaa; border-radius: 50%; animation: fall var(--time) var(--delay) linear infinite; }
+@keyframes fall { to { transform: translate(var(--drift), calc(100vh + 12px)); } }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #ffdeb92a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+th { text-transform: uppercase; color: var(--accent); letter-spacing: .08em; font-size: 15px; }
+th:first-child { width: 10%; }
+th:nth-child(2) { width: 56%; }
+.metric { font-variant-numeric: tabular-nums; text-align: right; }
+.lineup .snow { display: none; }
+.lineup .panel { position: absolute; right: 3vw; top: 20vh; width: min(480px, 65vw); padding: 14px 17px; border-radius: 13px; background: #081d2dc9; animation: roster 30s linear infinite both; }
+.lineup header { gap: 10px; }
+.lineup header img { width: 40px; height: 40px; }
+.lineup .eyebrow, .lineup #demo { font-size: 11px; }
+.lineup h1 { font-size: 28px; }
+.lineup #status { font-size: 15px; }
+.teams { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+.teams h2 { font-size: 19px; padding-bottom: 6px; border-bottom: 2px solid var(--team); }
+.teams ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.teams li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px; font-size: 17px; margin-block: 4px; }
+.teams li span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@keyframes roster { 0% { opacity: 0; } 3%, 34% { opacity: 1; } 38%, 100% { opacity: 0; } }
+.awards .panel { padding: 14px 24px; }
+.awards header { gap: 13px; flex-wrap: wrap; }
+.awards #sponsor img { width: 58px; height: 58px; }
+.awards #demo { position: static; margin-top: 6px; }
+.awards header img { width: 52px; height: 52px; }
+.awards h1 { font-size: clamp(24px, 5.8vh, 42px); }
+.awards #status { margin: 3px 0 9px; font-size: 15px; }
+.award-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.award-grid article { border-left: 3px solid var(--accent); padding: 6px 10px; background: #fff7ea0c; min-width: 0; }
+.award-grid h2 { font-size: clamp(14px, 3vh, 22px); color: var(--accent); margin-bottom: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.award-metric { color: var(--muted); font-size: clamp(11px, 1.9vh, 14px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.award-leaders { margin: 4px 0 0; padding: 0; list-style: none; }
+.award-leaders li { display: grid; grid-template-columns: 23px minmax(0, 1fr) auto; align-items: baseline; gap: 5px; padding: clamp(0px, .28vh, 2px) 2px; font-size: clamp(11px, 2.1vh, 16px); border-top: 1px solid #ffdeb92a; }
+.award-leaders li:first-child { font-weight: 900; background: #ffb23e10; }
+.award-leaders .award-rank { color: var(--accent); }
+.award-names { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+:is(.winter-heatwave, .sportsman-award, .north-poll) .panel { padding: clamp(14px, 4vh, 32px) clamp(16px, 3vw, 40px); }
+:is(.winter-heatwave, .sportsman-award, .north-poll) header > img { width: clamp(44px, 10vh, 74px); height: auto; }
+:is(.winter-heatwave, .sportsman-award, .north-poll) h1 { font-size: clamp(30px, 7vh, 62px); }
+:is(.winter-heatwave, .sportsman-award, .north-poll) #status { margin-block: 10px clamp(12px, 4vh, 28px); }
+:is(.standings, .winter-heatwave, .sportsman-award, .north-poll) #demo { position: static; margin-top: 16px; }
+.brad-award-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); }
+.brad-award-grid article, .sportsman-award-card, .north-poll-card { min-width: 0; padding: clamp(14px, 3vw, 38px); border: 1px solid #ffdeb95c; border-top: 4px solid var(--accent); border-radius: 14px; background: #fff7ea0c; overflow-wrap: anywhere; }
+.brad-award-grid h2 { font-size: clamp(22px, 4.7vh, 44px); color: var(--accent); margin-bottom: clamp(10px, 3vh, 26px); }
+.brad-award-caption { color: var(--muted); font-size: clamp(14px, 2.7vh, 20px); font-weight: 900; }
+.brad-award-names { margin-top: 6px; font-weight: 900; font-size: clamp(20px, 4.5vh, 40px); }
+.brad-award-details { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px; margin-top: clamp(8px, 2.5vh, 22px); color: var(--muted); }
+.brad-award-details .metric { color: var(--accent); font-size: clamp(18px, 3.5vh, 34px); font-weight: 900; text-align: left; }
+#overlay.winter-heatwave { overflow-y: auto; }
+.brad-thanks { color: var(--muted); font-size: clamp(13px, 2.5vh, 18px); }
+.brad-award-grid article.has-brad-placements { padding: clamp(12px, 2vw, 24px); }
+.brad-award-placements { font-size: clamp(13px, min(2.8vh, 3.8vw), 20px); }
+.brad-award-placements caption { color: var(--muted); font-weight: 900; text-align: left; }
+.brad-award-placements :is(th, td) { padding: clamp(3px, .75vh, 6px) clamp(3px, .7vw, 8px); white-space: normal; }
+.brad-award-placements th { font-size: clamp(10px, 1.9vh, 15px); }
+.brad-award-placements th:first-child { width: 16%; }
+.brad-award-placements th:nth-child(2) { width: auto; }
+.brad-award-placements th:nth-child(3) { width: 30%; }
+.brad-award-placements th:nth-child(4) { width: 16%; }
+.brad-award-placements td:first-child { color: var(--accent); font-weight: 900; }
+.brad-award-winner { background: #ffb23e1c; font-weight: 900; }
+#overlay:is(.sportsman-award, .north-poll) { overflow-y: auto; }
+.sportsman-award-card, .north-poll-card { width: min(100%, 1100px); margin: clamp(12px, 5vh, 54px) auto 0; padding: clamp(20px, 6vh, 56px); text-align: center; }
+:is(.sportsman-award-card, .north-poll-card) h2 { font-size: clamp(28px, 7vh, 72px); color: var(--accent); }
+.sportsman-award-caption, .north-poll-caption { color: var(--muted); font-size: clamp(14px, 2.7vh, 20px); font-weight: 900; margin-bottom: 6px; }
+.sportsman-award-votes, .north-poll-score { font-size: clamp(18px, 3.5vh, 34px); font-weight: 900; margin-top: 12px; }
+.sportsman-award-credit { color: var(--muted); font-size: clamp(13px, 2.3vh, 17px); margin-top: 8px; }
+.sportsman-award-card.has-placements { margin-top: 0; padding: clamp(12px, 2.4vh, 20px) clamp(12px, 3vw, 32px); }
+.sportsman-award-card.has-placements h2 { font-size: clamp(22px, min(4.7vh, 7vw), 48px); }
+.sportsman-award-card.has-placements .sportsman-award-votes { margin-top: 5px; }
+.sportsman-award-placements { width: min(100%, 760px); margin: 12px auto 0; font-size: clamp(13px, min(2.6vh, 3.9vw), 20px); }
+.sportsman-award-placements caption { color: var(--accent); font-weight: 900; text-align: left; }
+.sportsman-award-placements :is(th, td) { padding: clamp(4px, .8vh, 7px) clamp(2px, 1vw, 10px); }
+.sportsman-award-placements th { font-size: clamp(10px, 1.8vh, 15px); }
+.sportsman-award-placements th:first-child { width: clamp(38px, 13%, 90px); }
+.sportsman-award-placements th:nth-child(2) { width: auto; }
+.sportsman-award-placements th:nth-child(3) { width: clamp(46px, 18%, 130px); }
+.sportsman-award-placements td { white-space: normal; }
+.sportsman-award-placements td:first-child { color: var(--accent); font-weight: 900; }
+.north-poll-card.has-placements { margin-top: 0; padding: clamp(14px, 3vh, 28px) clamp(12px, 3vw, 32px); }
+.north-poll-card.has-placements h2 { font-size: clamp(24px, min(5.6vh, 7vw), 52px); }
+.north-poll-placements { width: min(100%, 760px); margin: clamp(12px, 3vh, 24px) auto 0; font-size: clamp(13px, min(2.9vh, 3.9vw), 22px); }
+.north-poll-placements caption { color: var(--accent); font-weight: 900; text-align: left; }
+.north-poll-placements :is(th, td) { padding: clamp(4px, 1vh, 8px) clamp(2px, 1vw, 10px); }
+.north-poll-placements th { font-size: clamp(10px, 1.9vh, 15px); }
+.north-poll-placements th:first-child { width: clamp(36px, 12%, 90px); }
+.north-poll-placements th:nth-child(2) { width: auto; }
+.north-poll-placements th:nth-child(3) { width: 36%; }
+.north-poll-placements th:nth-child(4) { width: clamp(40px, 14%, 100px); }
+.north-poll-placements td { white-space: normal; }
+.north-poll-placements td:first-child { color: var(--accent); font-weight: 900; }
+@media (max-width: 600px) {
+  .north-poll-placements th { font-size: 11px; letter-spacing: .04em; white-space: normal; overflow-wrap: anywhere; }
+  .north-poll-placements th:nth-child(3) { width: 30%; }
+  #overlay:is(.standings, .winter-heatwave) { overflow-y: auto; }
+  :is(.standings, .winter-heatwave, .sportsman-award, .north-poll) .panel { padding: 18px 16px; }
+  :is(.standings, .winter-heatwave, .sportsman-award, .north-poll) header { flex-wrap: wrap; gap: 12px; }
+  :is(.standings, .winter-heatwave, .sportsman-award, .north-poll) header > img { width: 44px; height: auto; }
+  :is(.standings, .winter-heatwave, .sportsman-award, .north-poll) header > img + div { flex: 1; }
+  :is(.standings, .winter-heatwave, .sportsman-award, .north-poll) h1 { font-size: clamp(28px, 9vw, 42px); }
+  :is(.winter-heatwave, .sportsman-award, .north-poll) #status { margin-block: 8px 14px; }
+  #sponsor:not([hidden]) { flex: 0 0 100%; margin-inline-start: 0; text-align: left; }
+  #sponsor img { width: 68px; }
+  :is(.sportsman-award-card, .north-poll-card) h2 { font-size: clamp(25px, 10vw, 40px); }
+  #overlay.winter-heatwave { padding: 12px; }
+  .winter-heatwave header { gap: 8px; }
+  .winter-heatwave h1 { font-size: clamp(23px, 7vw, 32px); }
+  .winter-heatwave #sponsor img { width: 52px; }
+  .brad-award-grid { grid-template-columns: minmax(0, 1fr); }
+  .brad-award-grid h2 { font-size: clamp(22px, 4vh, 30px); margin-bottom: 12px; }
+  .brad-award-grid .has-brad-placements h2 { font-size: 22px; margin-bottom: 6px; }
+  .brad-award-placements { font-size: 14px; }
+  .brad-award-placements :is(th, td) { padding: 3px; }
+  .brad-award-placements th:nth-child(3) { width: 34%; }
+  .brad-award-names { font-size: clamp(20px, 3vh, 26px); }
+  .brad-award-details { margin-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snow i { display: none; }
+  .lineup .panel { animation-timing-function: step-end; }
+}

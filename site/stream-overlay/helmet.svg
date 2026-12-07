@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <title>Husky Holiday helmet with a Santa hat</title>
+  <defs>
+    <linearGradient id="visor" x2="0" y2="1">
+      <stop stop-color="#ffb23e"/>
+      <stop offset="1" stop-color="#f59a24"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(3.2 3.2) scale(.9)" stroke="#0c2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Lower armor and brow -->
+    <path fill="#6e9160" d="M19 28C22 24 29 23 36 23c9 0 15 3 17 7v10l1 3c0 5-4 9-9 13-3 2-6 3-9 4-4-1-7-2-10-4-5-3-9-8-9-12l1-4z"/>
+    <path fill="#0c2933" stroke="none" d="M31 24h2v5h6v-5h2v7h10v2H21v-2h10z"/>
+    <path fill="url(#visor)" d="M22 32h28v5.5c0 4-4 7-9 9.1L38.5 42h-5L30 46.6c-5-2.1-8-5.1-8-9.1z"/>
+    <path fill="#0c2933" stroke="none" d="M33.5 42h5l3.2 3.7-3.2 13.7-2 .7 1.4-9.2h-4l1.1 9.2-2-.7-2.7-13.7zM26 53l3.7-2v4.5zM45.5 53 42 51v4.5z"/>
+    <!-- Santa hat and folded tail -->
+    <path fill="#ed3f3f" d="M10.2 39C9 29 14 18.4 21 10c4.1-4.9 8.2-7 12-6.5C39 4.1 47.8 12 53 19l-11 2-20-1c-3.3 4.2-6.6 11.8-7.6 19z"/>
+    <path fill="#ff5050" stroke="none" d="M11.5 36c.1-9.1 4.3-18 10.6-25.3 3.5-4.2 7.3-6.4 10.2-5.9-3.9 1.1-7.3 5.4-10.6 10.6-4.1 6.5-6.8 13.5-8.4 20.6z"/>
+    <path fill="none" stroke-width="1.8" d="M18 25c2.3-6.8 6-13.3 10-16.1"/>
+    <path fill="#faf9ee" d="M17.6 29.5c.7-5.6 2.9-9.8 5.7-11.5 2.5-1.6 7.9-1.7 13-1.6 6 .1 10.8.4 13.5 2.5 3.7 2.8 5.1 6.6 4.8 11.2l-3.2-.4c-4.3-3.6-9.6-4.9-15.4-4.9-6.8 0-11.6 1.6-15.7 5.1z"/>
+    <path fill="#dedfd5" stroke="none" d="M19.7 27.8c4.4-3.9 9.8-4.9 16.3-4.9 6.6 0 12.6 1.6 17.2 5.3v.5l-1.5-.2c-4.4-3.5-9.9-4.9-15.7-4.9-6.6 0-11.9 1.5-16.2 5z"/>
+    <circle fill="#faf9ee" cx="11" cy="43" r="5.1"/>
+  </g>
+</svg>

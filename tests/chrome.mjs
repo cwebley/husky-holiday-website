@@ -75,6 +75,8 @@ export async function withChrome(run) {
     socket?.close();
     const exited = new Promise(resolve => chrome.once('exit', resolve));
     if (chrome.exitCode === null && chrome.signalCode === null) { chrome.kill(); await exited; }
+    // Chrome helpers can inherit its pipes and keep the test process open after Chrome exits.
+    for (const stream of chrome.stdio) stream?.destroy();
     rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
   }
 }

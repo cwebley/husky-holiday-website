@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="vendor/swatchkit.css">
 <link rel="stylesheet" href="theme.css">
 <link rel="stylesheet" href="styles.css?v=map-plaques-1">
-<link rel="stylesheet" href="page.css?v=sponsor-plates">
+<link rel="stylesheet" href="page.css?v=results-home-1">
 <link rel="stylesheet" href="room-navigation.css?v=cabin-names-1">
 <script src="script.js?v=stable-viewport-1" defer></script>
 </head>
@@ -38,6 +38,7 @@
 <a class="site-nav__section" href="#how">How it works</a>
 <a class="site-nav__section" href="#cabin">Maps &amp; prizes</a>
 <a class="site-nav__section" href="#faq">FAQ</a>
+<a class="site-nav__results" href="results/">Results</a>
 <a class="button button--accent button--compact" href="https://discord.gg/SuCNdEVJbf">Join Discord</a>
 </nav>
 </div>
@@ -86,7 +87,8 @@
 <h2 class="date-survey__title" id="date-title"><time datetime="2026-12-05">Saturday, December 5</time></h2>
 </div>
 <p><time datetime="2026-12-05T20:00:00-05:00">8 PM Eastern</time> · 2026</p>
-<a class="button button--accent date-survey__button" href="https://discord.gg/SuCNdEVJbf">Join us on Discord</a>
+<p>Thanks for playing!</p>
+<a class="button button--accent date-survey__button" href="results/">View results</a>
 </aside>
 </div>
 </section>
@@ -122,8 +124,8 @@
 </div>
 
 <!-- Full-bleed experiment: the room is outside the constrained content column. -->
-<!-- THE ROOM: maps → cabin rules → prizes → previous winner above the LAN table -->
-<section id="cabin" data-js="story" aria-label="The maps, the cabin rules, the prizes and last year's winner" style="position: relative; height: 4500px">
+<!-- THE ROOM: maps → cabin rules → prizes → winners above the LAN table -->
+<section id="cabin" data-js="story" aria-label="The maps, the cabin rules, the prizes and the winners" style="position: relative; height: 4500px">
 <div data-stage="1" style="position: sticky; top: 0; height: 900px; display: flex; flex-direction: column; background: transparent">
 <div data-band="1" style="position: relative; flex: none; height: 132px; width: 100%; max-width: 1240px; margin: 0 auto">
 <div class="room-guide" data-room-guide>
@@ -139,7 +141,7 @@
 </div>
 <div data-cap="prizes" aria-hidden="true" style="position: absolute; left: 24px; right: 24px; bottom: 18px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px; opacity: 0; visibility: hidden">
 <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 900; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.05">Prizes</h2>
-<p style="margin: 0; flex: 1 1 360px; font-size: 17px; color: rgba(255,247,234,0.82)">1st $50 · 2nd $25 · 3rd $10, plus a pile of $1 bonus awards. Play 5+ games to qualify.</p>
+<p style="margin: 0; flex: 1 1 360px; font-size: 17px; color: rgba(255,247,234,0.82)">1st $100 · 2nd $50 · 3rd $25 · 4th $10 · 5th $5, plus bonus awards. Five counted games required for standings prizes.</p>
 </div>
 </div>
 <div data-view="1" style="position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; background: #2A1C0F; border-block: 1px solid rgba(255,255,255,0.14)">
@@ -324,21 +326,21 @@
 <div class="small-gift small-gift--rear" aria-hidden="true" style="position: absolute; left: 538px; top: 906px; width: 46px; height: 38px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 7px; bottom: 0; background: linear-gradient(90deg, #A2242A, #C4343A 45%, #A2242A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 9px; background: #C4343A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -3px; width: 7px; top: 0; bottom: 0; background: #E2BC5E"></div><div style="position: absolute; left: 50%; top: -7px; margin-left: -11px; width: 23px; height: 11px; background: radial-gradient(circle at 25% 60%, #E2BC5E 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #E2BC5E 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
 <div class="small-gift small-gift--rear" aria-hidden="true" style="position: absolute; left: 598px; top: 898px; width: 58px; height: 46px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 9px; bottom: 0; background: linear-gradient(90deg, #1F5A2E, #2E7444 45%, #1F5A2E); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 11px; background: #2E7444; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -4px; width: 9px; top: 0; bottom: 0; background: #E2BC5E"></div><div style="position: absolute; left: 50%; top: -9px; margin-left: -14px; width: 29px; height: 14px; background: radial-gradient(circle at 25% 60%, #E2BC5E 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #E2BC5E 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 196px; top: 924px; width: 42px; height: 34px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 6px; bottom: 0; background: linear-gradient(90deg, #D8CFBA, #F2ECDD 45%, #D8CFBA); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 8px; background: #F2ECDD; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -3px; width: 7px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -7px; margin-left: -10px; width: 21px; height: 10px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
-<div class="small-gift" aria-hidden="true" style="position: absolute; left: 252px; top: 916px; width: 54px; height: 42px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 8px; bottom: 0; background: linear-gradient(90deg, #C9A04A, #F0CF7A 45%, #C9A04A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 10px; background: #F0CF7A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -4px; width: 9px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -9px; margin-left: -13px; width: 27px; height: 13px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
+<div class="small-gift" aria-hidden="true" style="position: absolute; left: 252px; top: 916px; width: 54px; height: 42px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 8px; bottom: 0; background: linear-gradient(90deg, #C9A04A, #F0CF7A 45%, #C9A04A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 10px; background: #F0CF7A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -4px; width: 9px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -9px; margin-left: -13px; width: 27px; height: 13px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$2</span></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 320px; top: 928px; width: 36px; height: 30px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 5px; bottom: 0; background: linear-gradient(90deg, #C9A04A, #F0CF7A 45%, #C9A04A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 7px; background: #F0CF7A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -3px; width: 6px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -6px; margin-left: -9px; width: 18px; height: 9px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
 <!-- Podium awards are boxes; Halo props are separate gifts. -->
-<div class="podium-gift prize-first gift-gold" style="left: 300px; bottom: 80px; width: 240px; height: 240px" role="img" aria-label="1st place, $50, a large wrapped gift box">
+<div class="podium-gift prize-first gift-gold" style="left: 300px; bottom: 80px; width: 240px; height: 240px" role="img" aria-label="1st place, $100, a large wrapped gift box">
 <div class="gift-box-body" aria-hidden="true"></div><div class="gift-box-lid" aria-hidden="true"></div><div class="gift-ribbon-vertical" aria-hidden="true"></div><div class="gift-ribbon-horizontal" aria-hidden="true"></div>
 <svg class="gift-bow" aria-hidden="true" width="130" height="68" viewBox="0 0 130 68"><path d="M65 52C31 6 0 9 10 36C17 54 43 58 65 52Z"/><path d="M65 52C99 6 130 9 120 36C113 54 87 58 65 52Z"/><path d="M60 51L37 67 59 62 66 57 81 66 95 66 71 51Z"/><ellipse cx="65" cy="51" rx="12" ry="10"/></svg>
-<div class="gift-prize-tag"><div>1st place</div><strong>$50</strong></div></div>
-<div class="podium-gift prize-second gift-red" style="left: 95px; bottom: 80px; width: 200px; height: 190px" role="img" aria-label="2nd place, $25, a large wrapped gift box">
+<div class="gift-prize-tag"><div>1st place</div><strong>$100</strong></div></div>
+<div class="podium-gift prize-second gift-red" style="left: 95px; bottom: 80px; width: 200px; height: 190px" role="img" aria-label="2nd place, $50, a large wrapped gift box">
 <div class="gift-box-body" aria-hidden="true"></div><div class="gift-box-lid" aria-hidden="true"></div><div class="gift-ribbon-vertical" aria-hidden="true"></div><div class="gift-ribbon-horizontal" aria-hidden="true"></div>
 <svg class="gift-bow" aria-hidden="true" width="130" height="68" viewBox="0 0 130 68"><path d="M65 52C31 6 0 9 10 36C17 54 43 58 65 52Z"/><path d="M65 52C99 6 130 9 120 36C113 54 87 58 65 52Z"/><path d="M60 51L37 67 59 62 66 57 81 66 95 66 71 51Z"/><ellipse cx="65" cy="51" rx="12" ry="10"/></svg>
-<div class="gift-prize-tag"><div>2nd place</div><strong>$25</strong></div></div>
-<div class="podium-gift prize-third gift-green" style="left: 550px; bottom: 80px; width: 165px; height: 155px" role="img" aria-label="3rd place, $10, a large wrapped gift box">
+<div class="gift-prize-tag"><div>2nd place</div><strong>$50</strong></div></div>
+<div class="podium-gift prize-third gift-green" style="left: 550px; bottom: 80px; width: 165px; height: 155px" role="img" aria-label="3rd place, $25, a large wrapped gift box">
 <div class="gift-box-body" aria-hidden="true"></div><div class="gift-box-lid" aria-hidden="true"></div><div class="gift-ribbon-vertical" aria-hidden="true"></div><div class="gift-ribbon-horizontal" aria-hidden="true"></div>
 <svg class="gift-bow" aria-hidden="true" width="130" height="68" viewBox="0 0 130 68"><path d="M65 52C31 6 0 9 10 36C17 54 43 58 65 52Z"/><path d="M65 52C99 6 130 9 120 36C113 54 87 58 65 52Z"/><path d="M60 51L37 67 59 62 66 57 81 66 95 66 71 51Z"/><ellipse cx="65" cy="51" rx="12" ry="10"/></svg>
-<div class="gift-prize-tag"><div>3rd place</div><strong>$10</strong></div></div>
+<div class="gift-prize-tag"><div>3rd place</div><strong>$25</strong></div></div>
 <img class="helmet-gift" src="images/props/chief-helmet-gift.svg" alt="An extra gift, Master Chief’s helmet with a gold bow" width="156" height="174" style="position: absolute; left: 774px; top: 700px; width: 156px; height: 174px; z-index: 5; filter: drop-shadow(3px 6px 4px rgba(0,0,0,.35))">
 <!-- An extra floor gift beside the tree, clear of the existing prize tags. -->
 <div class="battle-rifle-gift weapon-gift" aria-hidden="true" style="position: absolute; left: 922px; top: 878px; width: 306px; height: 102px; z-index: 5"><img src="images/props/battle-rifle-gift.svg" alt="A gift-wrapped BR75 battle rifle with a bullpup magazine, carry handle, scope and red bow" width="306" height="102" style="display: block"><svg class="weapon-gift-tag" aria-hidden="true" focusable="false" width="306" height="102" viewBox="0 0 306 102" data-recipient="FourthString"><path class="weapon-tag-cord" d="M164 37 Q199 45 201 82"/><g transform="translate(195 73) rotate(-6)"><path class="weapon-tag-paper" d="M0 8 8 0 H94 Q96 0 96 2 V25 Q96 27 94 27 H8 L0 19Z"/><circle class="weapon-tag-eyelet" cx="6" cy="9" r="2"/><text x="13" y="10" class="weapon-tag-to">To:</text><text x="13" y="22" class="weapon-tag-name" font-size="11">FourthString</text></g></svg></div>
@@ -352,7 +354,7 @@
 <div class="gravity-hammer-gift weapon-gift" aria-hidden="true" style="position: absolute; left: 500px; top: 265px; z-index: 3; filter: drop-shadow(5px 7px 5px rgba(0,0,0,.4)); width: 420px; height: 706px"><img src="images/props/gravity-hammer-gift.svg" alt="A gravity hammer leaning against the wall beside the tree, with candy-cane wrapping on its shaft and a gold ribbon and bow" width="420" height="706" style="display: block"><svg class="weapon-gift-tag" aria-hidden="true" focusable="false" width="420" height="706" viewBox="0 0 420 706" data-recipient="Victory"><path class="weapon-tag-cord" d="M255 99 Q300 103 297 151"/><g transform="translate(291 142) rotate(8)"><path class="weapon-tag-paper" d="M0 8 8 0 H85 Q87 0 87 2 V30 Q87 32 85 32 H8 L0 24Z"/><circle class="weapon-tag-eyelet" cx="6" cy="9" r="2"/><text x="13" y="10" class="weapon-tag-to">To:</text><text x="13" y="27" class="weapon-tag-name" font-size="13">Victory</text></g></svg></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 370px; top: 918px; width: 50px; height: 40px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 8px; bottom: 0; background: linear-gradient(90deg, #A2242A, #C4343A 45%, #A2242A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 10px; background: #C4343A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -4px; width: 8px; top: 0; bottom: 0; background: #E2BC5E"></div><div style="position: absolute; left: 50%; top: -8px; margin-left: -12px; width: 25px; height: 12px; background: radial-gradient(circle at 25% 60%, #E2BC5E 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #E2BC5E 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 434px; top: 928px; width: 38px; height: 30px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 5px; bottom: 0; background: linear-gradient(90deg, #C9A04A, #F0CF7A 45%, #C9A04A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 7px; background: #F0CF7A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -3px; width: 6px; top: 0; bottom: 0; background: #2A6B3E"></div><div style="position: absolute; left: 50%; top: -6px; margin-left: -9px; width: 19px; height: 9px; background: radial-gradient(circle at 25% 60%, #2A6B3E 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #2A6B3E 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
-<div class="small-gift" aria-hidden="true" style="position: absolute; left: 486px; top: 926px; width: 40px; height: 32px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 6px; bottom: 0; background: linear-gradient(90deg, #D8CFBA, #F2ECDD 45%, #D8CFBA); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 8px; background: #F2ECDD; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -3px; width: 6px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -6px; margin-left: -10px; width: 20px; height: 10px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
+<div class="small-gift" aria-hidden="true" style="position: absolute; left: 486px; top: 926px; width: 40px; height: 32px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 6px; bottom: 0; background: linear-gradient(90deg, #D8CFBA, #F2ECDD 45%, #D8CFBA); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 8px; background: #F2ECDD; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -3px; width: 6px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -6px; margin-left: -10px; width: 20px; height: 10px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$2</span></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 540px; top: 932px; width: 32px; height: 26px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 5px; bottom: 0; background: linear-gradient(90deg, #A8939D, #C9B4BE 45%, #A8939D); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 7px; background: #C9B4BE; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -2px; width: 5px; top: 0; bottom: 0; background: #B3262A"></div><div style="position: absolute; left: 50%; top: -5px; margin-left: -8px; width: 16px; height: 8px; background: radial-gradient(circle at 25% 60%, #B3262A 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #B3262A 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 586px; top: 934px; width: 30px; height: 24px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 5px; bottom: 0; background: linear-gradient(90deg, #A2242A, #C4343A 45%, #A2242A); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 7px; background: #C4343A; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -2px; width: 5px; top: 0; bottom: 0; background: #E2BC5E"></div><div style="position: absolute; left: 50%; top: -5px; margin-left: -7px; width: 15px; height: 8px; background: radial-gradient(circle at 25% 60%, #E2BC5E 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #E2BC5E 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
 <div class="small-gift" aria-hidden="true" style="position: absolute; left: 630px; top: 930px; width: 34px; height: 28px"><div style="position: absolute; left: -3px; right: -3px; bottom: -4px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.45); filter: blur(3px)"></div><div style="position: absolute; left: 2px; right: 2px; top: 5px; bottom: 0; background: linear-gradient(90deg, #1F5A2E, #2E7444 45%, #1F5A2E); border-radius: 2px"></div><div style="position: absolute; left: 0; right: 0; top: 0; height: 7px; background: #2E7444; border-radius: 2px; box-shadow: 0 2px 3px rgba(0,0,0,0.3)"></div><div style="position: absolute; left: 50%; margin-left: -2px; width: 5px; top: 0; bottom: 0; background: #E2BC5E"></div><div style="position: absolute; left: 50%; top: -5px; margin-left: -8px; width: 17px; height: 8px; background: radial-gradient(circle at 25% 60%, #E2BC5E 0 34%, transparent 36%), radial-gradient(circle at 75% 60%, #E2BC5E 0 34%, transparent 36%)"></div><span class="bonus-gift-tag">$1</span></div>
@@ -371,10 +373,10 @@
 <span class="winner-plaque__name">Victory is BACK</span>
 <span class="winner-plaque__score">+17<small>flag diff.</small></span>
 </div>
-<div class="winner-plaque__row winner-plaque__row--open" data-winner-year="2026">
+<div class="winner-plaque__row" data-winner-year="2026">
 <span class="winner-plaque__year">2026</span>
-<span class="winner-plaque__name">Your name here</span>
-<span></span>
+<span class="winner-plaque__name">i chan i</span>
+<span class="winner-plaque__score">+11<small>flag diff.</small></span>
 </div>
 </div>
 <!-- Four-player holiday LAN setup shares the prize scene's spare right wall. -->
@@ -731,16 +733,18 @@
 <section class="visually-hidden" aria-labelledby="prizes-title">
 <h2 class="section-title" id="prizes-title">Prizes</h2>
 <ul role="list">
-<li>1st place: $50</li>
-<li>2nd place: $25</li>
-<li>3rd place: $10</li>
+<li>1st place: $100</li>
+<li>2nd place: $50</li>
+<li>3rd place: $25</li>
+<li>4th place: $10</li>
+<li>5th place: $5</li>
 </ul>
-<p>Plus $1 bonus awards.</p>
-<p>Play 5 or more games to qualify.</p>
+<p>There were also bonus and sponsor awards.</p>
+<p>Five counted games were required for standings prizes.</p>
 </section>
-<section class="visually-hidden" aria-labelledby="previous-winner-title">
-<h2 id="previous-winner-title">2025 Husky Holiday champion</h2>
-<p>2025: Victory is BACK, +17 flag differential. 2026: Your name here. The next winner has not been crowned.</p>
+<section class="visually-hidden" aria-labelledby="winners-title">
+<h2 id="winners-title">Husky Holiday winners</h2>
+<p>2025: Victory is BACK, +17 flag differential. 2026: i chan i, +11 flag differential.</p>
 </section>
 
 <div class="wrapper flow content-group">

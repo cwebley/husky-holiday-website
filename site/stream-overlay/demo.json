@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "revision": 6,
+  "countedMatches": 5,
+  "pending": false,
+  "standings": [
+    {"rank": 1, "name": "Snowdrift", "games": 5, "differential": 7},
+    {"rank": 2, "name": "Cocoa Chief", "games": 5, "differential": 5},
+    {"rank": 2, "name": "Tinsel Tiger", "games": 5, "differential": 5},
+    {"rank": 4, "name": "Flag Flurry", "games": 5, "differential": 3},
+    {"rank": 5, "name": "Frostbite", "games": 5, "differential": -2},
+    {"rank": 6, "name": "Gingerbread", "games": 5, "differential": -3},
+    {"rank": 7, "name": "Cold Snap", "games": 5, "differential": -5},
+    {"rank": 8, "name": "Sled Runner", "games": 5, "differential": -10}
+  ],
+  "lineup": {
+    "map": "Example map",
+    "teams": [
+      {"name": "Red team", "players": [
+        {"name": "Snowdrift", "differential": 7}, {"name": "Flag Flurry", "differential": 3},
+        {"name": "Frostbite", "differential": -2}, {"name": "Sled Runner", "differential": -10}
+      ]},
+      {"name": "Blue team", "players": [
+        {"name": "Cocoa Chief", "differential": 5}, {"name": "Tinsel Tiger", "differential": 5},
+        {"name": "Gingerbread", "differential": -3}, {"name": "Cold Snap", "differential": -5}
+      ]}
+    ]
+  },
+  "bradAwards": [
+    {"title": "Highest Multikill", "status": "awarded", "names": ["Cocoa Chief", "Tinsel Tiger"], "score": "Killtrocity", "game": 3,
+      "rows": [
+        {"rank": 1, "name": "Cocoa Chief", "score": "Killtrocity", "game": 3},
+        {"rank": 1, "name": "Tinsel Tiger", "score": "Killtrocity", "game": 3},
+        {"rank": 3, "name": "Cold Snap", "score": "Killtrocity", "game": 6},
+        {"rank": 4, "name": "Flag Flurry", "score": "Killtacular", "game": 4},
+        {"rank": 5, "name": "Gingerbread", "score": "Overkill", "game": 8},
+        {"rank": 5, "name": "Sled Runner", "score": "Overkill", "game": 8}
+      ]},
+    {"title": "Highest Killstreak", "status": "awarded", "names": ["Flag Flurry"], "score": "16 kills", "game": 4,
+      "rows": [
+        {"rank": 1, "name": "Flag Flurry", "score": "16 kills", "game": 4},
+        {"rank": 2, "name": "Sled Runner", "score": "14 kills", "game": 7},
+        {"rank": 3, "name": "Gingerbread", "score": "12 kills", "game": 1},
+        {"rank": 4, "name": "Cocoa Chief", "score": "10 kills", "game": 6},
+        {"rank": 5, "name": "Cold Snap", "score": "9 kills", "game": 8}
+      ]}
+  ],
+  "sportsmanAward": {
+    "status": "awarded", "names": ["Gingerbread", "Sled Runner"], "votes": 5,
+    "rows": [
+      {"rank": 1, "name": "Gingerbread", "votes": 5},
+      {"rank": 1, "name": "Sled Runner", "votes": 5},
+      {"rank": 3, "name": "Cold Snap", "votes": 4},
+      {"rank": 4, "name": "Flag Flurry", "votes": 3},
+      {"rank": 5, "name": "Cocoa Chief", "votes": 2},
+      {"rank": 5, "name": "Tinsel Tiger", "votes": 2}
+    ]
+  },
+  "northPollAward": {
+    "status": "awarded",
+    "names": ["Cider Scout", "Marshmallow"],
+    "score": "3/2 pick points",
+    "rows": [
+      {"rank": 1, "name": "Cider Scout", "score": "3/2 pick points", "polls": 5},
+      {"rank": 1, "name": "Marshmallow", "score": "3/2 pick points", "polls": 4},
+      {"rank": 3, "name": "Pine Scout", "score": "1/2 pick points", "polls": 4},
+      {"rank": 4, "name": "Sled Runner", "score": "0 pick points", "polls": 2},
+      {"rank": 5, "name": "Frost Courier", "score": "-1/2 pick points", "polls": 3}
+    ]
+  },
+  "awards": {
+    "revision": 6,
+    "entries": [
+      {"title": "Santa's Delivery Service", "metric": "Flag-running points per CTF game", "leaders": [
+        {"rank": 1, "names": ["Snowdrift"], "score": "21.4"}, {"rank": 2, "names": ["Tinsel Tiger"], "score": "18.2"},
+        {"rank": 3, "names": ["Flag Flurry"], "score": "17.5"}, {"rank": 4, "names": ["Cocoa Chief"], "score": "16.8"},
+        {"rank": 5, "names": ["Cold Snap"], "score": "15.9"}
+      ]},
+      {"title": "North Pole Security", "metric": "Flag-defense points per CTF game", "leaders": [
+        {"rank": 1, "names": ["Frostbite"], "score": "11.2"}, {"rank": 2, "names": ["Sled Runner", "Flag Flurry"], "score": "9.8"},
+        {"rank": 4, "names": ["Gingerbread"], "score": "9.2"}, {"rank": 5, "names": ["Cold Snap"], "score": "8.8"}
+      ]},
+      {"title": "Down the Chimney", "metric": "Captures per CTF game", "leaders": [
+        {"rank": 1, "names": ["Cocoa Chief"], "score": "2.4"}, {"rank": 2, "names": ["Snowdrift"], "score": "2.2"},
+        {"rank": 3, "names": ["Tinsel Tiger"], "score": "2.0"}, {"rank": 4, "names": ["Flag Flurry"], "score": "1.8"},
+        {"rank": 5, "names": ["Frostbite", "Cold Snap"], "score": "1.6"}
+      ]},
+      {"title": "The Nutcracker", "metric": "Kill/death ratio", "leaders": [
+        {"rank": 1, "names": ["Gingerbread"], "score": "2.92"}, {"rank": 2, "names": ["Frostbite"], "score": "2.48"},
+        {"rank": 3, "names": ["Cocoa Chief"], "score": "2.33"}, {"rank": 4, "names": ["Cold Snap"], "score": "2.18"},
+        {"rank": 5, "names": ["Snowdrift"], "score": "1.95"}
+      ]},
+      {"title": "December Deadeye", "metric": "Shot accuracy", "leaders": [
+        {"rank": 1, "names": ["Sled Runner"], "score": "61.8%"}, {"rank": 2, "names": ["Snowdrift"], "score": "60.2%"},
+        {"rank": 3, "names": ["Cold Snap"], "score": "56.0%"}, {"rank": 4, "names": ["Cocoa Chief"], "score": "54.7%"},
+        {"rank": 5, "names": ["Flag Flurry"], "score": "54.1%"}
+      ]},
+      {"title": "Highest Multikill", "metric": "Highest single multikill medal tier", "leaders": [
+        {"rank": 1, "names": ["Cocoa Chief", "Tinsel Tiger"], "score": "Killtrocity"},
+        {"rank": 3, "names": ["Snowdrift"], "score": "Killtacular"},
+        {"rank": 4, "names": ["Flag Flurry", "Cold Snap"], "score": "Overkill"}
+      ]},
+      {"title": "Highest Killstreak", "metric": "Kills in one spree", "leaders": [
+        {"rank": 1, "names": ["Flag Flurry"], "score": "16"}, {"rank": 2, "names": ["Snowdrift"], "score": "14"},
+        {"rank": 3, "names": ["Frostbite", "Tinsel Tiger"], "score": "12"}, {"rank": 5, "names": ["Cold Snap"], "score": "11"}
+      ]},
+      {"title": "Snowmies", "metric": "Pair win rate", "leaders": [
+        {"rank": 1, "names": ["Cocoa Chief + Snowdrift"], "score": "100%"},
+        {"rank": 2, "names": ["Frostbite + Flag Flurry"], "score": "75%"},
+        {"rank": 3, "names": ["Cold Snap + Sled Runner"], "score": "67%"},
+        {"rank": 4, "names": ["Gingerbread + Tinsel Tiger"], "score": "60%"},
+        {"rank": 5, "names": ["Sled Runner + Flag Flurry"], "score": "50%"}
+      ]},
+      {"title": "The Great Thaw", "metric": "Flags of deficit overcome", "leaders": [
+        {"rank": 1, "names": ["Tinsel Tiger"], "score": "10"}, {"rank": 2, "names": ["Cocoa Chief"], "score": "8"},
+        {"rank": 3, "names": ["Sled Runner"], "score": "5"}, {"rank": 4, "names": ["Snowdrift"], "score": "4"},
+        {"rank": 5, "names": ["Flag Flurry"], "score": "3"}
+      ]},
+      {"title": "Some Reassembly Required", "metric": "Deaths per game", "leaders": [
+        {"rank": 1, "names": ["Sled Runner"], "score": "27.6"}, {"rank": 2, "names": ["Gingerbread"], "score": "26.2"},
+        {"rank": 3, "names": ["Frostbite"], "score": "24.8"}, {"rank": 4, "names": ["Cocoa Chief"], "score": "24.0"},
+        {"rank": 5, "names": ["Cold Snap"], "score": "22.2"}
+      ]},
+      {"title": "Snowball Fight", "metric": "Share of kills from grenades", "leaders": [
+        {"rank": 1, "names": ["Cocoa Chief"], "score": "22%"}, {"rank": 2, "names": ["Cold Snap"], "score": "20%"},
+        {"rank": 3, "names": ["Tinsel Tiger"], "score": "18%"}, {"rank": 4, "names": ["Sled Runner"], "score": "17%"},
+        {"rank": 5, "names": ["Snowdrift"], "score": "16%"}
+      ]}
+    ]
+  }
+}

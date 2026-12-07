@@ -5,15 +5,21 @@ import { join } from 'node:path';
 import { withChrome } from './chrome.mjs';
 const base = process.env.SITE_URL || 'http://127.0.0.1:8084/';
 await withChrome(async ({ page, evaluate, load, errors }) => {
-  for (const path of ['', '2025/', 'current-game-overlay.html', 'standings-overlay.html']) {
+  for (const path of ['', 'results/', '2025/', 'current-game-overlay.html', 'standings-overlay.html']) {
     for (const width of [390, 1440]) {
       await page('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: false });
       await load(new URL(path, base).href);
-      assert.deepEqual(await evaluate('[...document.images].filter(i => !i.complete || !i.naturalWidth).map(i => i.src)'), [], `Broken images: ${path}`);
+      // Offscreen sponsor marks are lazy-loaded; check the files rather than the scroll position.
+      assert.deepEqual(await evaluate(`Promise.all([...document.images].map(async i => {
+        i.loading = 'eager'; try { await i.decode(); return null; } catch { return i.src; }
+      })).then(images => images.filter(Boolean))`), [], `Broken images: ${path}`);
       assert(await evaluate('[...document.styleSheets].some(s => s.href && s.cssRules.length)'), `Styles missing: ${path}`);
       if (!path) {
         assert.equal(await evaluate('document.querySelector("link[rel=canonical]").href'), 'https://huskyholiday.win/');
         assert.equal(await evaluate('[...document.links].filter(a => new URL(a.href).pathname.startsWith("/2025/")).length'), 0);
+        assert(await evaluate('[...document.querySelectorAll("nav a")].some(a => a.pathname.endsWith("/results/"))'), 'Homepage nav links to results');
+      } else if (path === 'results/') {
+        assert(await evaluate('document.body.scrollWidth <= innerWidth + 1'), `Results overflow at ${width}`);
       } else if (path === '2025/') {
         assert.equal(await evaluate('document.title'), 'Husky Raid Holiday Tournament 2025');
         assert(await evaluate('document.body.innerText.includes("Saturday December 13th")'));

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12354e">
+<title>2026 tournament results | Husky Holiday</title>
+<meta name="description" content="Final standings, prizes and award leaderboards for the December 5, 2026 Husky Raid Holiday Tournament.">
+<link rel="canonical" href="https://huskyholiday.win/results/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 tournament results | Husky Holiday">
+<meta property="og:description" content="Final standings, prizes and award leaderboards from the 2nd annual Husky Raid Holiday Tournament.">
+<meta property="og:url" content="https://huskyholiday.win/results/">
+<meta property="og:image" content="https://huskyholiday.win/images/social-card.png?v=dec5">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="stylesheet" href="../vendor/swatchkit.css">
+<link rel="stylesheet" href="../theme.css">
+<link rel="stylesheet" href="../page.css?v=sponsor-plates">
+<link rel="stylesheet" href="results.css">
+<script src="../script.js" defer></script>
+<script src="results.js" defer></script>
+</head>
+<body class="results-page">
+<a class="results-skip" href="#main-content">Skip to results</a>
+<header class="site-header">
+  <div class="wrapper repel site-header__inner">
+    <a class="site-brand" href="../">Husky Holiday</a>
+    <nav class="cluster site-nav" aria-label="Site">
+      <a class="site-nav__section" href="../#how">How it works</a>
+      <a class="site-nav__section" href="../#cabin">Maps &amp; prizes</a>
+      <a class="site-nav__section" href="../#faq">FAQ</a>
+      <a class="site-nav__section" href="./" aria-current="page">Results</a>
+      <a class="button button--accent button--compact" href="https://discord.gg/SuCNdEVJbf">Join Discord</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-main" id="main-content" tabindex="-1">
+  <div class="page-background" aria-hidden="true">
+    <div class="page-background__glow"></div>
+    <canvas class="page-background__snow" data-js="snow"></canvas>
+  </div>
+  <div class="wrapper results-hero" id="top">
+    <div>
+      <h1>Tournament <em>results</em></h1>
+      <p class="results-deck">Standings, records and prizes from the 2nd annual Husky Holiday on <time datetime="2026-12-05">December 5, 2026</time>.</p>
+      <p class="results-total" id="results-total" hidden></p>
+      <p class="results-sponsors">Thanks to our tournament sponsors, <a href="#hart">HART</a> and <a href="#winter-heatwave">Judy Dempcy Homes</a>.</p>
+    </div>
+    <svg class="results-hero__crest" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <title>Husky Holiday helmet with a Santa hat</title>
+  <defs>
+    <linearGradient id="visor" x2="0" y2="1">
+      <stop stop-color="#ffb23e"/>
+      <stop offset="1" stop-color="#f59a24"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(3.2 3.2) scale(.9)" stroke="#0c2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Lower armor and brow -->
+    <path fill="#6e9160" d="M19 28C22 24 29 23 36 23c9 0 15 3 17 7v10l1 3c0 5-4 9-9 13-3 2-6 3-9 4-4-1-7-2-10-4-5-3-9-8-9-12l1-4z"/>
+    <path fill="#0c2933" stroke="none" d="M31 24h2v5h6v-5h2v7h10v2H21v-2h10z"/>
+    <path fill="url(#visor)" d="M22 32h28v5.5c0 4-4 7-9 9.1L38.5 42h-5L30 46.6c-5-2.1-8-5.1-8-9.1z"/>
+    <path fill="#0c2933" stroke="none" d="M33.5 42h5l3.2 3.7-3.2 13.7-2 .7 1.4-9.2h-4l1.1 9.2-2-.7-2.7-13.7zM26 53l3.7-2v4.5zM45.5 53 42 51v4.5z"/>
+    <!-- Santa hat and folded tail -->
+    <path fill="#ed3f3f" d="M10.2 39C9 29 14 18.4 21 10c4.1-4.9 8.2-7 12-6.5C39 4.1 47.8 12 53 19l-11 2-20-1c-3.3 4.2-6.6 11.8-7.6 19z"/>
+    <path fill="#ff5050" stroke="none" d="M11.5 36c.1-9.1 4.3-18 10.6-25.3 3.5-4.2 7.3-6.4 10.2-5.9-3.9 1.1-7.3 5.4-10.6 10.6-4.1 6.5-6.8 13.5-8.4 20.6z"/>
+    <path fill="none" stroke-width="1.8" d="M18 25c2.3-6.8 6-13.3 10-16.1"/>
+    <path fill="#faf9ee" d="M17.6 29.5c.7-5.6 2.9-9.8 5.7-11.5 2.5-1.6 7.9-1.7 13-1.6 6 .1 10.8.4 13.5 2.5 3.7 2.8 5.1 6.6 4.8 11.2l-3.2-.4c-4.3-3.6-9.6-4.9-15.4-4.9-6.8 0-11.6 1.6-15.7 5.1z"/>
+    <path fill="#dedfd5" stroke="none" d="M19.7 27.8c4.4-3.9 9.8-4.9 16.3-4.9 6.6 0 12.6 1.6 17.2 5.3v.5l-1.5-.2c-4.4-3.5-9.9-4.9-15.7-4.9-6.6 0-11.9 1.5-16.2 5z"/>
+    <circle fill="#faf9ee" cx="11" cy="43" r="5.1"/>
+  </g>
+</svg>
+  </div>
+
+  <div class="results-content" id="results-content" hidden>
+    <section class="wrapper results-section results-standings panel" id="standings" aria-labelledby="standings-title">
+      <header class="results-section__heading">
+        <div>
+          <h2 id="standings-title">Flag Differential Leaderboard</h2>
+          <p>Ranked by cumulative flag differential, the flags your teams captured minus the flags they conceded. Five counted games qualified a player for a standings prize.</p>
+        </div>
+      </header>
+      <div id="standings-board"></div>
+    </section>
+
+    <section class="wrapper results-section" id="flag-awards" aria-labelledby="bonus-title-1">
+      <header class="results-section__heading">
+        <div>
+          <h2 id="bonus-title-1">Flag awards</h2>
+        </div>
+      </header>
+      <div class="award-grid" id="bonus-grid-1"></div>
+    </section>
+
+    <section class="results-section award-feature award-feature--hart" id="hart" aria-labelledby="hart-title">
+      <header class="wrapper results-section__heading">
+        <div>
+          <h2 id="hart-title">HART Good Sportsman Award</h2>
+          <p>Throughout the tournament, players voted for good sportsmanship from a rotating ballot of their peers. Cheers to the players who kept spirits high and treated both sides with class, even when the games got close.</p>
+          <p class="award-credit">Thanks HART and Steve DeAngelis!</p>
+        </div>
+        <div class="sponsor-marks"><a href="https://hartinc.com/"><img src="../images/sponsors/hart-on-white.png" width="112" height="112" alt="HART"></a></div>
+      </header>
+      <div class="wrapper" id="hart-board"></div>
+    </section>
+
+    <section class="wrapper results-section" id="local-legends" aria-labelledby="legend-title">
+      <header class="results-section__heading">
+        <div>
+          <h2 id="legend-title">Local Legends</h2>
+          <p id="legend-rules"></p>
+        </div>
+      </header>
+      <div class="legend-list" id="legend-cards"></div>
+    </section>
+
+    <section class="wrapper results-section" id="combat-awards" aria-labelledby="bonus-title-2">
+      <header class="results-section__heading">
+        <div>
+          <h2 id="bonus-title-2">Combat awards &amp; medal awards</h2>
+        </div>
+      </header>
+      <div class="award-grid" id="bonus-grid-2"></div>
+    </section>
+
+    <section class="results-section award-feature award-feature--heatwave" id="winter-heatwave" aria-labelledby="heatwave-title">
+      <header class="wrapper results-section__heading">
+        <div>
+          <h2 id="heatwave-title">Winter Heatwave Awards</h2>
+          <p>A player's first counted game was enough to qualify.</p>
+          <p class="award-credit">Presented by Brad Copelin at Judy Dempcy Homes</p>
+        </div>
+        <div class="sponsor-marks"><div><img src="../images/sponsors/judy-on-white.png" width="112" height="112" alt="Judy Dempcy Homes"></div></div>
+      </header>
+      <div class="wrapper heatwave-grid" id="heatwave-boards"></div>
+    </section>
+
+    <section class="wrapper results-section" id="event-awards" aria-labelledby="bonus-title-3">
+      <header class="results-section__heading">
+        <div>
+          <h2 id="bonus-title-3">Event awards</h2>
+        </div>
+      </header>
+      <div class="award-grid" id="bonus-grid-3"></div>
+    </section>
+
+    <section class="wrapper results-section panel award-feature award-feature--poll" id="north-poll" aria-labelledby="poll-title">
+      <header class="results-section__heading">
+        <div>
+          <h2 id="poll-title">The North Poll</h2>
+        </div>
+      </header>
+      <div id="poll-board"></div>
+    </section>
+  </div>
+  <p class="wrapper results-status" id="results-status" role="status">Loading the results…</p>
+  <noscript>
+    <p class="wrapper results-status">Turn on JavaScript to view the tables, or <a href="results.json">open the results data</a>.</p>
+  </noscript>
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="wrapper flow site-footer__inner">
+    <h2 class="site-footer__title" id="footer-title">Husky Holiday<br><span>Good games. Good company.</span></h2>
+    <div class="repel site-footer__links">
+      <div class="cluster site-footer__actions">
+        <a class="button button--accent" href="../">Tournament home</a>
+        <a class="button" href="https://discord.gg/SuCNdEVJbf">Discord</a>
+        <a class="button" href="https://twitch.tv/huskyholiday">Twitch</a>
+        <a class="button" href="#top">Back to top</a>
+      </div>
+      <p class="site-footer__credit">Hosted by G</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
